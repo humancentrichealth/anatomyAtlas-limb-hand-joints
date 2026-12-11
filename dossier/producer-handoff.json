@@ -1,0 +1,1774 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "job": "LIMB-HAND-JOINTS",
+  "assetId": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4",
+  "producer": "w79-p3-limb-hand-joints-bilateral",
+  "candidateRun": "canonical",
+  "geometryAttempt": "native-k",
+  "hmc": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.hmc",
+  "candidateMember": "outputs/female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.10d",
+  "fieldMember": "outputs/female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.sdfb",
+  "meshTriangleCount": 65968,
+  "reopenMatch": true,
+  "scope": "Bilateral adult reference osseous wrists and hands with radiocarpal and midcarpal capsules, separately registered thumb saddle cavities, common CMC, MCP and digital interphalangeal capsules. A transverse retinacular roof and osseous-fit volar lining surround retained tendon and median nerve tissues with distinct radial and ulnar synovial bursal boundaries.",
+  "openScope": "Synthetic reference joint clearance and capsule thickness. The W77 tendon and nerve profiles retain their order and identity with a measured dorsopalmar section fit in the osteological chart. Native retinacular insertion bundles approach the roof and four osseous pillars within 0.1 mm, with finite separation retained between the tissue and bone geometry. Model anchors and passive poses are teaching witnesses. The registered Y79 mm carpal dissection preserves its open longitudinal passage and accompanies the Y73 mm exact whole-model comparison. Fluid pressure, vascular perfusion, calibrated ligament strain, patient-specific fit, and qualified clinical acceptance remain open.",
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-flexor-retinaculum-carpal-tunnel-lumen": {
+      "side": "right",
+      "articulation": "carpal",
+      "member": "outputs/sections/right-carpal-interface.json",
+      "sourceSha256": "847fb83dc84cc5d1d5b0ea4c77c75d8ed746eadb64628d0fa6cd083e3abe6dcd",
+      "genuineLumenTriangles": 1775,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 22635,
+      "mode": "occupied-interface",
+      "intactPrimarySha256": "e75405bb088b7120423883a377af65c79c13948677125f6e896e1d65b41d64da",
+      "intactTissueSection": "outputs/sections/right-carpal-contents.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#intact-median-and-nine-flexor-tendon-tissues",
+      "intactTissueSourceSha256": "abd6136af91afa64485de5a4ff678e4da381dfec043c2a1210bb37c198ea32b1",
+      "qualifiedIntactTissueTriangles": 1398,
+      "radialDepth": [
+        0.11177583954967842,
+        0.8153669199360969
+      ],
+      "sameCoordinateInterfaceProof": "Qualified descriptor centroids are inside both the native roofed canal and the matching intact tendon or median-nerve contour. Registered populated field retains bursal walls, tendon and nerve samples. The positive route exits through an authored longitudinal specimen crop.",
+      "excludedResidualClearanceTriangles": 22623,
+      "excludedRawRasterOverreachTriangles": 12,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/right-carpal-interface-physical-qualified.json",
+        "sha256": "ac607e1aded4f0f95739914fa9f5c5afb70d1f5734f9b879fdb06d28a3987c7e",
+        "bytes": 14343
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-right-carpal-interface/export/right-carpal-interface-registered.10d",
+          "sha256": "847fb83dc84cc5d1d5b0ea4c77c75d8ed746eadb64628d0fa6cd083e3abe6dcd",
+          "bytes": 741568
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-right-carpal-interface/export/right-carpal-interface-registered.sdfb",
+          "sha256": "5a46f17a77588a3417f0a8c83686f7b4fef8fe91840a5ceefaa5cb34f6a3ea5c",
+          "bytes": 716608
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-right-carpal-interface/export/sections/right-carpal-interface.json",
+          "sha256": "3d8db04bff285e08252b03c0c68306de50461c2645fc7dd451d13db688dec6c6",
+          "bytes": 1444
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-right-carpal-contents/export/right-carpal-contents-registered.10d",
+          "sha256": "abd6136af91afa64485de5a4ff678e4da381dfec043c2a1210bb37c198ea32b1",
+          "bytes": 247616
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-right-carpal-contents/export/right-carpal-contents-registered.sdfb",
+          "sha256": "13bad687d689440b3becaa8ae448fadcde05588cd85fd7c44b2e83a2a5861b88",
+          "bytes": 228160
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-right-carpal-contents/export/sections/right-carpal-contents.json",
+          "sha256": "0bff91df2d758477131d00d91017ea84aee54fbb90f5005cc2f544061b517386",
+          "bytes": 1076
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-right-carpal-populated/export/right-carpal-populated-registered.10d",
+          "sha256": "09e702dbda8082d5899ec56b07df8a517b4785dc884984d139c6d5bee878c05e",
+          "bytes": 282176
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-right-carpal-populated/export/right-carpal-populated-registered.sdfb",
+          "sha256": "3b6fea929393739d7092a818479a2063ecbfdaf7637bf5f8798f59142a6054c4",
+          "bytes": 232768
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-right-carpal-populated/export/sections/right-carpal-populated.json",
+          "sha256": "d1e3451b08937a4e74546eee15d7cddbcec26c0e36c7401f49dd32b1d80b5bea",
+          "bytes": 1073
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/right-carpal-interface-physical-qualified.json",
+          "sha256": "ac607e1aded4f0f95739914fa9f5c5afb70d1f5734f9b879fdb06d28a3987c7e",
+          "bytes": 14343
+        }
+      ],
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/right-carpal-interface-physical-qualified.json",
+        "sha256": "ac607e1aded4f0f95739914fa9f5c5afb70d1f5734f9b879fdb06d28a3987c7e",
+        "bytes": 14343
+      },
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/right-carpal-interface-physical-qualified.json",
+        "sha256": "ac607e1aded4f0f95739914fa9f5c5afb70d1f5734f9b879fdb06d28a3987c7e",
+        "bytes": 14343
+      },
+      "counterparts": [
+        {
+          "side": "left",
+          "articulation": "carpal",
+          "member": "outputs/sections/left-carpal-interface.json",
+          "sourceSha256": "a216ffc8bbaf7f5fa40d9b4ecc17a0256db913687c8840b35e9e47594463cf4e",
+          "genuineLumenTriangles": 1770,
+          "offTargetComponents": 0,
+          "excludedBoundaryTriangles": 22598,
+          "mode": "occupied-interface",
+          "intactPrimarySha256": "e75405bb088b7120423883a377af65c79c13948677125f6e896e1d65b41d64da",
+          "intactTissueSection": "outputs/sections/left-carpal-contents.json",
+          "intactTissueIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#intact-median-and-nine-flexor-tendon-tissues",
+          "intactTissueSourceSha256": "a08813bc7112deeeea79220748c4e4884dc22a78bb23c460059b910c021ce12d",
+          "qualifiedIntactTissueTriangles": 1386,
+          "radialDepth": [
+            0.11177579066118125,
+            0.8153664832838942
+          ],
+          "sameCoordinateInterfaceProof": "Qualified descriptor centroids are inside both the native roofed canal and the matching intact tendon or median-nerve contour. Registered populated field retains bursal walls, tendon and nerve samples. The positive route exits through an authored longitudinal specimen crop.",
+          "excludedResidualClearanceTriangles": 22598,
+          "excludedRawRasterOverreachTriangles": 0,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/left-carpal-interface-physical-qualified.json",
+            "sha256": "13640f0cc4132301c9bc8199099f8fd1d69f746228364a770600b3bb144f598f",
+            "bytes": 14388
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-left-carpal-interface/export/left-carpal-interface-registered.10d",
+              "sha256": "a216ffc8bbaf7f5fa40d9b4ecc17a0256db913687c8840b35e9e47594463cf4e",
+              "bytes": 749632
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-left-carpal-interface/export/left-carpal-interface-registered.sdfb",
+              "sha256": "85a9cadd82f4b12072f1f49b96f5566a0932d83627d50a62e561fc2d9c4d83e0",
+              "bytes": 724672
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-left-carpal-interface/export/sections/left-carpal-interface.json",
+              "sha256": "eff9822314cec64259e20d54eac0d83974fe270b9938099beeb506d197013a27",
+              "bytes": 1444
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-left-carpal-contents/export/left-carpal-contents-registered.10d",
+              "sha256": "a08813bc7112deeeea79220748c4e4884dc22a78bb23c460059b910c021ce12d",
+              "bytes": 247616
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-left-carpal-contents/export/left-carpal-contents-registered.sdfb",
+              "sha256": "1466f5d715f402dab55bea8810e2632b7002b670bb3abf9e42667045edb0c0c9",
+              "bytes": 228160
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-left-carpal-contents/export/sections/left-carpal-contents.json",
+              "sha256": "4f452ffa8a256167e14e9d4214f10f7277d5de1233d90bdfc6b67636effd6700",
+              "bytes": 1076
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-left-carpal-populated/export/left-carpal-populated-registered.10d",
+              "sha256": "bd01d3ae0a24d900a042559042d599e689b8e5d7d76cce881193a22a601f7431",
+              "bytes": 282176
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-left-carpal-populated/export/left-carpal-populated-registered.sdfb",
+              "sha256": "4c6e740289d313100c2112e6b4c2bab8c5a2540dd2e37c4d268d190e029b2c77",
+              "bytes": 232768
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-left-carpal-populated/export/sections/left-carpal-populated.json",
+              "sha256": "9df799eb3304e3583cf92e9b511502b970de9dd9e9515c1d37b9ee290bbe5b13",
+              "bytes": 1073
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/left-carpal-interface-physical-qualified.json",
+              "sha256": "13640f0cc4132301c9bc8199099f8fd1d69f746228364a770600b3bb144f598f",
+              "bytes": 14388
+            }
+          ],
+          "cutawayReceipt": {
+            "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/left-carpal-interface-physical-qualified.json",
+            "sha256": "13640f0cc4132301c9bc8199099f8fd1d69f746228364a770600b3bb144f598f",
+            "bytes": 14388
+          },
+          "intactRegistrationEvidence": {
+            "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/left-carpal-interface-physical-qualified.json",
+            "sha256": "13640f0cc4132301c9bc8199099f8fd1d69f746228364a770600b3bb144f598f",
+            "bytes": 14388
+          }
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-radiocarpal-synovial-joint-cavity": {
+      "side": "right",
+      "articulation": "radiocarpal",
+      "member": "outputs/sections/right-radiocarpal.json",
+      "sourceSha256": "d642c20bfca2e79afc298f005291ad5cec6abb208337fd924722c2155058fac2",
+      "genuineLumenTriangles": 5710,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 4,
+      "mode": "enclosed",
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/right-radiocarpal-physical-qualified.json",
+        "sha256": "b5538b47a4097b03f5b93b897731d6c4053b1e16b4c93a5b27fd38c9160dc4f9",
+        "bytes": 3066
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-right-radiocarpal/export/right-radiocarpal-registered.10d",
+          "sha256": "d642c20bfca2e79afc298f005291ad5cec6abb208337fd924722c2155058fac2",
+          "bytes": 256000
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-right-radiocarpal/export/right-radiocarpal-registered.sdfb",
+          "sha256": "00802bde708c497a78c5dccd17ec5e052e4a16fee1f0d7dc93ae36ab810e1bcf",
+          "bytes": 239680
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-right-radiocarpal/export/sections/right-radiocarpal.json",
+          "sha256": "41252dc2e722e2cceaea5c929a3492c14ee18fa4a7c80b3ce70252261b5a3075",
+          "bytes": 1434
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/right-radiocarpal-physical-qualified.json",
+          "sha256": "b5538b47a4097b03f5b93b897731d6c4053b1e16b4c93a5b27fd38c9160dc4f9",
+          "bytes": 3066
+        }
+      ],
+      "counterparts": [
+        {
+          "side": "left",
+          "articulation": "radiocarpal",
+          "member": "outputs/sections/left-radiocarpal.json",
+          "sourceSha256": "586fa4026089bbc42aab802bd52bdcd6594f1e54e017d1ca3eb6c143f27c9311",
+          "genuineLumenTriangles": 5720,
+          "offTargetComponents": 0,
+          "excludedBoundaryTriangles": 0,
+          "mode": "enclosed",
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/left-radiocarpal-physical-qualified.json",
+            "sha256": "b20742cd57d5afde8a804e693b83d0162f68aed6d307c35aabce9d1e6a18cda7",
+            "bytes": 3055
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-left-radiocarpal/export/left-radiocarpal-registered.10d",
+              "sha256": "586fa4026089bbc42aab802bd52bdcd6594f1e54e017d1ca3eb6c143f27c9311",
+              "bytes": 256000
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-left-radiocarpal/export/left-radiocarpal-registered.sdfb",
+              "sha256": "9a1ff4e3223001029f46c881ad20009c7c4198f565129187ae0518d5ff59e42b",
+              "bytes": 239680
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-left-radiocarpal/export/sections/left-radiocarpal.json",
+              "sha256": "47f72f3b34e4413dd4ed12ce30e4cfdf01ca4d3fe70b4427f4e8ca2ebc20fd47",
+              "bytes": 1434
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/left-radiocarpal-physical-qualified.json",
+              "sha256": "b20742cd57d5afde8a804e693b83d0162f68aed6d307c35aabce9d1e6a18cda7",
+              "bytes": 3055
+            }
+          ]
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-midcarpal-first-cmc-synovial-cavity": {
+      "side": "right",
+      "articulation": "midcarpal",
+      "member": "outputs/sections/right-midcarpal.json",
+      "sourceSha256": "fa7bf02f7dca01d135a007028420dfe82bf063eec0231ac2e77caecdfdbd26ac",
+      "genuineLumenTriangles": 5465,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 3,
+      "mode": "enclosed",
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/right-midcarpal-physical-qualified.json",
+        "sha256": "c7ebd439cf7f243f8ea54bf836abfcfdfb84b6cb6d213e3a9b303b51a5e3e66d",
+        "bytes": 3051
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-right-midcarpal/export/right-midcarpal-registered.10d",
+          "sha256": "fa7bf02f7dca01d135a007028420dfe82bf063eec0231ac2e77caecdfdbd26ac",
+          "bytes": 246784
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-right-midcarpal/export/right-midcarpal-registered.sdfb",
+          "sha256": "8c0498d4ffa21284c42626aa51cbaf4032b539956d8b023d8c78a084c34d3450",
+          "bytes": 230464
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-right-midcarpal/export/sections/right-midcarpal.json",
+          "sha256": "046302181a3e93774cbc8cbae5a2de0facc9da2e0aef679d2369d0f9ac0cfd1e",
+          "bytes": 1437
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/right-midcarpal-physical-qualified.json",
+          "sha256": "c7ebd439cf7f243f8ea54bf836abfcfdfb84b6cb6d213e3a9b303b51a5e3e66d",
+          "bytes": 3051
+        }
+      ],
+      "counterparts": [
+        {
+          "side": "left",
+          "articulation": "midcarpal",
+          "member": "outputs/sections/left-midcarpal.json",
+          "sourceSha256": "967890782b7b12a3368cb11a7245d11bcaee027f4cc73c4a6e7e131c5ce5d869",
+          "genuineLumenTriangles": 5472,
+          "offTargetComponents": 0,
+          "excludedBoundaryTriangles": 2,
+          "mode": "enclosed",
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/left-midcarpal-physical-qualified.json",
+            "sha256": "5a3f24d8a867364227aa498ce256b7c930f898a20aa0c4177421f032a86ffef6",
+            "bytes": 3046
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-left-midcarpal/export/left-midcarpal-registered.10d",
+              "sha256": "967890782b7b12a3368cb11a7245d11bcaee027f4cc73c4a6e7e131c5ce5d869",
+              "bytes": 246784
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-left-midcarpal/export/left-midcarpal-registered.sdfb",
+              "sha256": "f5cbab5e695059d42ed09e56fa8678879ba931dbcf4c6002e6861498445eea1c",
+              "bytes": 230464
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-left-midcarpal/export/sections/left-midcarpal.json",
+              "sha256": "68bb50a3b46cda6188e11d0d9406fa0f602f5336c8ddfa501998e24943c109b6",
+              "bytes": 1437
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/left-midcarpal-physical-qualified.json",
+              "sha256": "5a3f24d8a867364227aa498ce256b7c930f898a20aa0c4177421f032a86ffef6",
+              "bytes": 3046
+            }
+          ]
+        },
+        {
+          "side": "right",
+          "articulation": "thumb-cmc",
+          "member": "outputs/sections/right-thumb-cmc.json",
+          "sourceSha256": "3ef26ff9bd5ac5265113f235e4467b2c7e4317a5c04936bb0c3ccff9c5d781f7",
+          "genuineLumenTriangles": 3590,
+          "offTargetComponents": 0,
+          "excludedBoundaryTriangles": 0,
+          "mode": "enclosed",
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/right-thumb-cmc-physical-qualified.json",
+            "sha256": "adacecedc28fe85e14e197ba4849e3ee8ef1b8e63b137b7b8d607ab32c97dd39",
+            "bytes": 3048
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-right-thumb-cmc/export/right-thumb-cmc-registered.10d",
+              "sha256": "3ef26ff9bd5ac5265113f235e4467b2c7e4317a5c04936bb0c3ccff9c5d781f7",
+              "bytes": 132736
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-right-thumb-cmc/export/right-thumb-cmc-registered.sdfb",
+              "sha256": "4adfb9bb732c5f513cbace4ad9a4d5674e3590558080fd1ff87506d673eb2bf1",
+              "bytes": 116416
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-right-thumb-cmc/export/sections/right-thumb-cmc.json",
+              "sha256": "ea8312699dd0946814214c2381988c151a1b1ae3884c5fcc78a178f5b5925386",
+              "bytes": 1436
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/right-thumb-cmc-physical-qualified.json",
+              "sha256": "adacecedc28fe85e14e197ba4849e3ee8ef1b8e63b137b7b8d607ab32c97dd39",
+              "bytes": 3048
+            }
+          ]
+        },
+        {
+          "side": "left",
+          "articulation": "thumb-cmc",
+          "member": "outputs/sections/left-thumb-cmc.json",
+          "sourceSha256": "8a54954b346e581e7554c678dfa509c86712273a49d34624d268f12772831034",
+          "genuineLumenTriangles": 3583,
+          "offTargetComponents": 0,
+          "excludedBoundaryTriangles": 1,
+          "mode": "enclosed",
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/left-thumb-cmc-physical-qualified.json",
+            "sha256": "7db4d5e5c7c18b9630582291ded6ca2b5ab92b19d0d3b4e457394ea6099a34ef",
+            "bytes": 3047
+          },
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-left-thumb-cmc/export/left-thumb-cmc-registered.10d",
+              "sha256": "8a54954b346e581e7554c678dfa509c86712273a49d34624d268f12772831034",
+              "bytes": 132736
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-left-thumb-cmc/export/left-thumb-cmc-registered.sdfb",
+              "sha256": "e8726c72c95b9eac2505ff6d2583953a4a6bc7684c8e3d8e8b8039852b59fb0d",
+              "bytes": 116416
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-left-thumb-cmc/export/sections/left-thumb-cmc.json",
+              "sha256": "bb78cc4642b59fad95053ff1ce75e09351b8110076b61f5df53b5aa94e059ace",
+              "bytes": 1436
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/left-thumb-cmc-physical-qualified.json",
+              "sha256": "7db4d5e5c7c18b9630582291ded6ca2b5ab92b19d0d3b4e457394ea6099a34ef",
+              "bytes": 3047
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "planeReviews": {
+    "coronal-bilateral-radiocarpal-midcarpal-mcp": {
+      "member": "outputs/sections/coronal-bilateral-radiocarpal-midcarpal-mcp.json",
+      "reason": "Coronal view of the exact bilateral wrist, midcarpal and MCP chart. Multiple anatomical regions use the neutral pick."
+    },
+    "axial-bilateral-roofed-carpal-tunnels": {
+      "member": "outputs/sections/axial-bilateral-roofed-carpal-tunnels.json",
+      "reason": "Exact bilateral axial roofed tunnel section in the verified osteological chart at Y73 mm. Registered ipsilateral Y79 mm occupied sections carry the target picks."
+    },
+    "sagittal-radiocarpal-capitate-third-ray": {
+      "member": "outputs/sections/sagittal-radiocarpal-capitate-third-ray.json",
+      "reason": "Sagittal section at the right capitate to third-ray chart. Exact comparisons preserve the multipartment morphology."
+    }
+  },
+  "sections": {
+    "axial-bilateral-roofed-carpal-tunnels": {
+      "member": "outputs/sections/axial-bilateral-roofed-carpal-tunnels.json",
+      "sourceMember": "outputs/female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.10d",
+      "sourceSha256": "e75405bb088b7120423883a377af65c79c13948677125f6e896e1d65b41d64da",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.073
+      ],
+      "wallTriangles": 4370,
+      "lumenTriangles": 4,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 115773,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 0
+        },
+        {
+          "first_index": 115773,
+          "index_count": 13110,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 1
+        },
+        {
+          "first_index": 128883,
+          "index_count": 12,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#unassigned-multiple-compartments",
+          "semantic_id_hex": "08b9da5f2c1b7e5a",
+          "surface_region": 2
+        }
+      ]
+    },
+    "coronal-bilateral-radiocarpal-midcarpal-mcp": {
+      "member": "outputs/sections/coronal-bilateral-radiocarpal-midcarpal-mcp.json",
+      "sourceMember": "outputs/female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.10d",
+      "sourceSha256": "e75405bb088b7120423883a377af65c79c13948677125f6e896e1d65b41d64da",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        -0.0155
+      ],
+      "wallTriangles": 3708,
+      "lumenTriangles": 16,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 152667,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 0
+        },
+        {
+          "first_index": 152667,
+          "index_count": 11124,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 1
+        },
+        {
+          "first_index": 163791,
+          "index_count": 48,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#unassigned-multiple-compartments",
+          "semantic_id_hex": "08b9da5f2c1b7e5a",
+          "surface_region": 2
+        }
+      ]
+    },
+    "left-carpal-contents": {
+      "member": "outputs/sections/left-carpal-contents.json",
+      "sourceMember": "outputs/left-carpal-contents-registered.10d",
+      "sourceSha256": "a08813bc7112deeeea79220748c4e4884dc22a78bb23c460059b910c021ce12d",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.079
+      ],
+      "wallTriangles": 1386,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 101133,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#intact-median-and-nine-flexor-tendon-tissues",
+          "semantic_id_hex": "081889518fc33fcc",
+          "surface_region": 0
+        },
+        {
+          "first_index": 101133,
+          "index_count": 4158,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#intact-median-and-nine-flexor-tendon-tissues",
+          "semantic_id_hex": "081889518fc33fcc",
+          "surface_region": 1
+        }
+      ]
+    },
+    "left-carpal-interface": {
+      "member": "outputs/sections/left-carpal-interface.json",
+      "sourceMember": "outputs/left-carpal-interface-registered.10d",
+      "sourceSha256": "a216ffc8bbaf7f5fa40d9b4ecc17a0256db913687c8840b35e9e47594463cf4e",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.079
+      ],
+      "wallTriangles": 6862,
+      "lumenTriangles": 24368,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 725649,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 0
+        },
+        {
+          "first_index": 725649,
+          "index_count": 20586,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 1
+        },
+        {
+          "first_index": 746235,
+          "index_count": 73104,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-flexor-retinaculum-carpal-tunnel-lumen",
+          "semantic_id_hex": "06cbdd7a7b144b98",
+          "surface_region": 2
+        }
+      ]
+    },
+    "left-carpal-populated": {
+      "member": "outputs/sections/left-carpal-populated.json",
+      "sourceMember": "outputs/left-carpal-populated-registered.10d",
+      "sourceSha256": "bd01d3ae0a24d900a042559042d599e689b8e5d7d76cce881193a22a601f7431",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.079
+      ],
+      "wallTriangles": 3528,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 257094,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 0
+        },
+        {
+          "first_index": 257094,
+          "index_count": 10584,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 1
+        }
+      ]
+    },
+    "left-midcarpal": {
+      "member": "outputs/sections/left-midcarpal.json",
+      "sourceMember": "outputs/left-midcarpal-registered.10d",
+      "sourceSha256": "967890782b7b12a3368cb11a7245d11bcaee027f4cc73c4a6e7e131c5ce5d869",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.05705
+      ],
+      "wallTriangles": 3368,
+      "lumenTriangles": 5474,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 59163,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 0
+        },
+        {
+          "first_index": 59163,
+          "index_count": 10104,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 1
+        },
+        {
+          "first_index": 69267,
+          "index_count": 16422,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-midcarpal-first-cmc-synovial-cavity",
+          "semantic_id_hex": "08ece6cfd77e8250",
+          "surface_region": 2
+        }
+      ]
+    },
+    "left-radiocarpal": {
+      "member": "outputs/sections/left-radiocarpal.json",
+      "sourceMember": "outputs/left-radiocarpal-registered.10d",
+      "sourceSha256": "586fa4026089bbc42aab802bd52bdcd6594f1e54e017d1ca3eb6c143f27c9311",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0303
+      ],
+      "wallTriangles": 3476,
+      "lumenTriangles": 5720,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 59448,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 0
+        },
+        {
+          "first_index": 59448,
+          "index_count": 10428,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 1
+        },
+        {
+          "first_index": 69876,
+          "index_count": 17160,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-radiocarpal-synovial-joint-cavity",
+          "semantic_id_hex": "0767be2045a3e92d",
+          "surface_region": 2
+        }
+      ]
+    },
+    "left-thumb-cmc": {
+      "member": "outputs/sections/left-thumb-cmc.json",
+      "sourceMember": "outputs/left-thumb-cmc-registered.10d",
+      "sourceSha256": "8a54954b346e581e7554c678dfa509c86712273a49d34624d268f12772831034",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.08598
+      ],
+      "wallTriangles": 2364,
+      "lumenTriangles": 3584,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 37911,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 0
+        },
+        {
+          "first_index": 37911,
+          "index_count": 7092,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 1
+        },
+        {
+          "first_index": 45003,
+          "index_count": 10752,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-midcarpal-first-cmc-synovial-cavity",
+          "semantic_id_hex": "08ece6cfd77e8250",
+          "surface_region": 2
+        }
+      ]
+    },
+    "right-carpal-contents": {
+      "member": "outputs/sections/right-carpal-contents.json",
+      "sourceMember": "outputs/right-carpal-contents-registered.10d",
+      "sourceSha256": "abd6136af91afa64485de5a4ff678e4da381dfec043c2a1210bb37c198ea32b1",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.079
+      ],
+      "wallTriangles": 1398,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 108165,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#intact-median-and-nine-flexor-tendon-tissues",
+          "semantic_id_hex": "081889518fc33fcc",
+          "surface_region": 0
+        },
+        {
+          "first_index": 108165,
+          "index_count": 4194,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#intact-median-and-nine-flexor-tendon-tissues",
+          "semantic_id_hex": "081889518fc33fcc",
+          "surface_region": 1
+        }
+      ]
+    },
+    "right-carpal-interface": {
+      "member": "outputs/sections/right-carpal-interface.json",
+      "sourceMember": "outputs/right-carpal-interface-registered.10d",
+      "sourceSha256": "847fb83dc84cc5d1d5b0ea4c77c75d8ed746eadb64628d0fa6cd083e3abe6dcd",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.079
+      ],
+      "wallTriangles": 6848,
+      "lumenTriangles": 24410,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 795669,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 0
+        },
+        {
+          "first_index": 795669,
+          "index_count": 20544,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 1
+        },
+        {
+          "first_index": 816213,
+          "index_count": 73230,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-flexor-retinaculum-carpal-tunnel-lumen",
+          "semantic_id_hex": "06cbdd7a7b144b98",
+          "surface_region": 2
+        }
+      ]
+    },
+    "right-carpal-populated": {
+      "member": "outputs/sections/right-carpal-populated.json",
+      "sourceMember": "outputs/right-carpal-populated-registered.10d",
+      "sourceSha256": "09e702dbda8082d5899ec56b07df8a517b4785dc884984d139c6d5bee878c05e",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.079
+      ],
+      "wallTriangles": 3556,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 274428,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 0
+        },
+        {
+          "first_index": 274428,
+          "index_count": 10668,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 1
+        }
+      ]
+    },
+    "right-midcarpal": {
+      "member": "outputs/sections/right-midcarpal.json",
+      "sourceMember": "outputs/right-midcarpal-registered.10d",
+      "sourceSha256": "fa7bf02f7dca01d135a007028420dfe82bf063eec0231ac2e77caecdfdbd26ac",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.05705
+      ],
+      "wallTriangles": 3362,
+      "lumenTriangles": 5468,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 59157,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 0
+        },
+        {
+          "first_index": 59157,
+          "index_count": 10086,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 1
+        },
+        {
+          "first_index": 69243,
+          "index_count": 16404,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-midcarpal-first-cmc-synovial-cavity",
+          "semantic_id_hex": "08ece6cfd77e8250",
+          "surface_region": 2
+        }
+      ]
+    },
+    "right-radiocarpal": {
+      "member": "outputs/sections/right-radiocarpal.json",
+      "sourceMember": "outputs/right-radiocarpal-registered.10d",
+      "sourceSha256": "d642c20bfca2e79afc298f005291ad5cec6abb208337fd924722c2155058fac2",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0303
+      ],
+      "wallTriangles": 3474,
+      "lumenTriangles": 5714,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 58935,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 0
+        },
+        {
+          "first_index": 58935,
+          "index_count": 10422,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 1
+        },
+        {
+          "first_index": 69357,
+          "index_count": 17142,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-radiocarpal-synovial-joint-cavity",
+          "semantic_id_hex": "0767be2045a3e92d",
+          "surface_region": 2
+        }
+      ]
+    },
+    "right-thumb-cmc": {
+      "member": "outputs/sections/right-thumb-cmc.json",
+      "sourceMember": "outputs/right-thumb-cmc-registered.10d",
+      "sourceSha256": "3ef26ff9bd5ac5265113f235e4467b2c7e4317a5c04936bb0c3ccff9c5d781f7",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.08598
+      ],
+      "wallTriangles": 2358,
+      "lumenTriangles": 3590,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 37533,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 0
+        },
+        {
+          "first_index": 37533,
+          "index_count": 7074,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 1
+        },
+        {
+          "first_index": 44607,
+          "index_count": 10770,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-midcarpal-first-cmc-synovial-cavity",
+          "semantic_id_hex": "08ece6cfd77e8250",
+          "surface_region": 2
+        }
+      ]
+    },
+    "sagittal-radiocarpal-capitate-third-ray": {
+      "member": "outputs/sections/sagittal-radiocarpal-capitate-third-ray.json",
+      "sourceMember": "outputs/female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.10d",
+      "sourceSha256": "e75405bb088b7120423883a377af65c79c13948677125f6e896e1d65b41d64da",
+      "plane": [
+        1.0,
+        0.0,
+        0.0,
+        -0.0858
+      ],
+      "wallTriangles": 3098,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 234993,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 0
+        },
+        {
+          "first_index": 234993,
+          "index_count": 9294,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4#bilateral-articular-and-retinacular-tissue",
+          "semantic_id_hex": "01261aca2e79aedd",
+          "surface_region": 1
+        }
+      ]
+    }
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/selection.json",
+      "sha256": "41a7d926a85dfc13b8f9275429eb618b7f54ccbe13dd6bf7a5e16b144e42f1f6",
+      "bytes": 9536
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/strict/female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.hmc",
+      "sha256": "188a5cc5ed2d5fd8f10acc652db9b24117ca15c033d107f68437b1a5791a6517",
+      "bytes": 31675610
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.10d",
+      "sha256": "e75405bb088b7120423883a377af65c79c13948677125f6e896e1d65b41d64da",
+      "bytes": 2397312
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.sdfb",
+      "sha256": "9baa3d01dcaee9770b0ec3717ba91dc5493d8143abd9571ac8f4fb5943a501cb",
+      "bytes": 360640
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.hmc",
+      "sha256": "188a5cc5ed2d5fd8f10acc652db9b24117ca15c033d107f68437b1a5791a6517",
+      "bytes": 31675610
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.q42",
+      "sha256": "059b7160cf123786731f9d21c41a30586e5962a6ccce08dd76000e13fa495999",
+      "bytes": 23035
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/element.q42",
+      "sha256": "0e2fd6bfebaa5182d6064d3aaadcb9485b3281d13dd7ba2f00194ddeac4b1d1d",
+      "bytes": 23035
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/preview/front-view-assumed.png",
+      "sha256": "5b3f41af25676f74df9229415c319e07aac0872ab2ab656faf163abe16ad8e8e",
+      "bytes": 330589
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/preview/side-view-assumed.png",
+      "sha256": "5e1b0460222af64fd2980a6fe395fbb38b8bb0eaa4126bab2d5826b63f8810c0",
+      "bytes": 192021
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "5d806097eaa9deb6d12eb2b22ce2c6e062e19776992950f6a8784ed8919ffb5c",
+      "bytes": 400944
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/geometry-qualification.json",
+      "sha256": "21e5af8cf2b1abefee25b2cc24d2823523c3a2b61b8d349a5ecea75a522577c2",
+      "bytes": 51579
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/target-and-plane-qualification.json",
+      "sha256": "0a1207f8f11cd44c17ac5aedbdb214d24aeedfcc636d29ef61f4f55ac48bfaa3",
+      "bytes": 49512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/model-validation.json",
+      "sha256": "91976a02fdcfc5f19d28b729764d333c2408dd597f94a35acb9342ef10ec89f5",
+      "bytes": 7757
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/parameter-ledger.json",
+      "sha256": "4a73ce710f53bec569389615007cc490062b5efe76d0ae4fcfb509202a594a48",
+      "bytes": 4357
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/semantic-parity.json",
+      "sha256": "f666add0732f26b519585681e69988210635e71aa0c00016325dd970680f612a",
+      "bytes": 7766
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/source-register.json",
+      "sha256": "7935549d7a5ee58482e53771d948ebb4c5e28f3313afa50fd49410a57d1cfc2e",
+      "bytes": 30442
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/hmc-member-evidence.json",
+      "sha256": "d7c328525207fe5fbe31e0ecaedd8cd7e23db8c84f8eeaf917b5f5ca30f7e3aa",
+      "bytes": 9522
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/verify-native.json",
+      "sha256": "6f1e9e69caf38268808fd2f97b804222a87d672785854a379d9d5a949ad51321",
+      "bytes": 8445
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/preview/review-receipt.json",
+      "sha256": "aa0cb65a49bdecd4a920c7b0584ddbd58372e891e60e46328b1320c7a9e7b620",
+      "bytes": 4010
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/left-carpal-interface-physical-qualified.json",
+      "sha256": "13640f0cc4132301c9bc8199099f8fd1d69f746228364a770600b3bb144f598f",
+      "bytes": 14388
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/left-midcarpal-physical-qualified.json",
+      "sha256": "5a3f24d8a867364227aa498ce256b7c930f898a20aa0c4177421f032a86ffef6",
+      "bytes": 3046
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/left-radiocarpal-physical-qualified.json",
+      "sha256": "b20742cd57d5afde8a804e693b83d0162f68aed6d307c35aabce9d1e6a18cda7",
+      "bytes": 3055
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/left-thumb-cmc-physical-qualified.json",
+      "sha256": "7db4d5e5c7c18b9630582291ded6ca2b5ab92b19d0d3b4e457394ea6099a34ef",
+      "bytes": 3047
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/right-carpal-interface-physical-qualified.json",
+      "sha256": "ac607e1aded4f0f95739914fa9f5c5afb70d1f5734f9b879fdb06d28a3987c7e",
+      "bytes": 14343
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/right-midcarpal-physical-qualified.json",
+      "sha256": "c7ebd439cf7f243f8ea54bf836abfcfdfb84b6cb6d213e3a9b303b51a5e3e66d",
+      "bytes": 3051
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/right-radiocarpal-physical-qualified.json",
+      "sha256": "b5538b47a4097b03f5b93b897731d6c4053b1e16b4c93a5b27fd38c9160dc4f9",
+      "bytes": 3066
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/review/right-thumb-cmc-physical-qualified.json",
+      "sha256": "adacecedc28fe85e14e197ba4849e3ee8ef1b8e63b137b7b8d607ab32c97dd39",
+      "bytes": 3048
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-right-carpal-interface/export/right-carpal-interface-registered.10d",
+      "sha256": "847fb83dc84cc5d1d5b0ea4c77c75d8ed746eadb64628d0fa6cd083e3abe6dcd",
+      "bytes": 741568
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-right-carpal-interface/export/right-carpal-interface-registered.sdfb",
+      "sha256": "5a46f17a77588a3417f0a8c83686f7b4fef8fe91840a5ceefaa5cb34f6a3ea5c",
+      "bytes": 716608
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-right-carpal-interface/export/sections/right-carpal-interface.json",
+      "sha256": "3d8db04bff285e08252b03c0c68306de50461c2645fc7dd451d13db688dec6c6",
+      "bytes": 1444
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-right-carpal-contents/export/right-carpal-contents-registered.10d",
+      "sha256": "abd6136af91afa64485de5a4ff678e4da381dfec043c2a1210bb37c198ea32b1",
+      "bytes": 247616
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-right-carpal-contents/export/right-carpal-contents-registered.sdfb",
+      "sha256": "13bad687d689440b3becaa8ae448fadcde05588cd85fd7c44b2e83a2a5861b88",
+      "bytes": 228160
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-right-carpal-contents/export/sections/right-carpal-contents.json",
+      "sha256": "0bff91df2d758477131d00d91017ea84aee54fbb90f5005cc2f544061b517386",
+      "bytes": 1076
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-right-carpal-populated/export/right-carpal-populated-registered.10d",
+      "sha256": "09e702dbda8082d5899ec56b07df8a517b4785dc884984d139c6d5bee878c05e",
+      "bytes": 282176
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-right-carpal-populated/export/right-carpal-populated-registered.sdfb",
+      "sha256": "3b6fea929393739d7092a818479a2063ecbfdaf7637bf5f8798f59142a6054c4",
+      "bytes": 232768
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-right-carpal-populated/export/sections/right-carpal-populated.json",
+      "sha256": "d1e3451b08937a4e74546eee15d7cddbcec26c0e36c7401f49dd32b1d80b5bea",
+      "bytes": 1073
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-left-carpal-interface/export/left-carpal-interface-registered.10d",
+      "sha256": "a216ffc8bbaf7f5fa40d9b4ecc17a0256db913687c8840b35e9e47594463cf4e",
+      "bytes": 749632
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-left-carpal-interface/export/left-carpal-interface-registered.sdfb",
+      "sha256": "85a9cadd82f4b12072f1f49b96f5566a0932d83627d50a62e561fc2d9c4d83e0",
+      "bytes": 724672
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-left-carpal-interface/export/sections/left-carpal-interface.json",
+      "sha256": "eff9822314cec64259e20d54eac0d83974fe270b9938099beeb506d197013a27",
+      "bytes": 1444
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-left-carpal-contents/export/left-carpal-contents-registered.10d",
+      "sha256": "a08813bc7112deeeea79220748c4e4884dc22a78bb23c460059b910c021ce12d",
+      "bytes": 247616
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-left-carpal-contents/export/left-carpal-contents-registered.sdfb",
+      "sha256": "1466f5d715f402dab55bea8810e2632b7002b670bb3abf9e42667045edb0c0c9",
+      "bytes": 228160
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-left-carpal-contents/export/sections/left-carpal-contents.json",
+      "sha256": "4f452ffa8a256167e14e9d4214f10f7277d5de1233d90bdfc6b67636effd6700",
+      "bytes": 1076
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-left-carpal-populated/export/left-carpal-populated-registered.10d",
+      "sha256": "bd01d3ae0a24d900a042559042d599e689b8e5d7d76cce881193a22a601f7431",
+      "bytes": 282176
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-left-carpal-populated/export/left-carpal-populated-registered.sdfb",
+      "sha256": "4c6e740289d313100c2112e6b4c2bab8c5a2540dd2e37c4d268d190e029b2c77",
+      "bytes": 232768
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-j/field-left-carpal-populated/export/sections/left-carpal-populated.json",
+      "sha256": "9df799eb3304e3583cf92e9b511502b970de9dd9e9515c1d37b9ee290bbe5b13",
+      "bytes": 1073
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-right-radiocarpal/export/right-radiocarpal-registered.10d",
+      "sha256": "d642c20bfca2e79afc298f005291ad5cec6abb208337fd924722c2155058fac2",
+      "bytes": 256000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-right-radiocarpal/export/right-radiocarpal-registered.sdfb",
+      "sha256": "00802bde708c497a78c5dccd17ec5e052e4a16fee1f0d7dc93ae36ab810e1bcf",
+      "bytes": 239680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-right-radiocarpal/export/sections/right-radiocarpal.json",
+      "sha256": "41252dc2e722e2cceaea5c929a3492c14ee18fa4a7c80b3ce70252261b5a3075",
+      "bytes": 1434
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-left-radiocarpal/export/left-radiocarpal-registered.10d",
+      "sha256": "586fa4026089bbc42aab802bd52bdcd6594f1e54e017d1ca3eb6c143f27c9311",
+      "bytes": 256000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-left-radiocarpal/export/left-radiocarpal-registered.sdfb",
+      "sha256": "9a1ff4e3223001029f46c881ad20009c7c4198f565129187ae0518d5ff59e42b",
+      "bytes": 239680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-left-radiocarpal/export/sections/left-radiocarpal.json",
+      "sha256": "47f72f3b34e4413dd4ed12ce30e4cfdf01ca4d3fe70b4427f4e8ca2ebc20fd47",
+      "bytes": 1434
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-right-midcarpal/export/right-midcarpal-registered.10d",
+      "sha256": "fa7bf02f7dca01d135a007028420dfe82bf063eec0231ac2e77caecdfdbd26ac",
+      "bytes": 246784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-right-midcarpal/export/right-midcarpal-registered.sdfb",
+      "sha256": "8c0498d4ffa21284c42626aa51cbaf4032b539956d8b023d8c78a084c34d3450",
+      "bytes": 230464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-right-midcarpal/export/sections/right-midcarpal.json",
+      "sha256": "046302181a3e93774cbc8cbae5a2de0facc9da2e0aef679d2369d0f9ac0cfd1e",
+      "bytes": 1437
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-left-midcarpal/export/left-midcarpal-registered.10d",
+      "sha256": "967890782b7b12a3368cb11a7245d11bcaee027f4cc73c4a6e7e131c5ce5d869",
+      "bytes": 246784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-left-midcarpal/export/left-midcarpal-registered.sdfb",
+      "sha256": "f5cbab5e695059d42ed09e56fa8678879ba931dbcf4c6002e6861498445eea1c",
+      "bytes": 230464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-left-midcarpal/export/sections/left-midcarpal.json",
+      "sha256": "68bb50a3b46cda6188e11d0d9406fa0f602f5336c8ddfa501998e24943c109b6",
+      "bytes": 1437
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-right-thumb-cmc/export/right-thumb-cmc-registered.10d",
+      "sha256": "3ef26ff9bd5ac5265113f235e4467b2c7e4317a5c04936bb0c3ccff9c5d781f7",
+      "bytes": 132736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-right-thumb-cmc/export/right-thumb-cmc-registered.sdfb",
+      "sha256": "4adfb9bb732c5f513cbace4ad9a4d5674e3590558080fd1ff87506d673eb2bf1",
+      "bytes": 116416
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-right-thumb-cmc/export/sections/right-thumb-cmc.json",
+      "sha256": "ea8312699dd0946814214c2381988c151a1b1ae3884c5fcc78a178f5b5925386",
+      "bytes": 1436
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-left-thumb-cmc/export/left-thumb-cmc-registered.10d",
+      "sha256": "8a54954b346e581e7554c678dfa509c86712273a49d34624d268f12772831034",
+      "bytes": 132736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-left-thumb-cmc/export/left-thumb-cmc-registered.sdfb",
+      "sha256": "e8726c72c95b9eac2505ff6d2583953a4a6bc7684c8e3d8e8b8039852b59fb0d",
+      "bytes": 116416
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-a/field-left-thumb-cmc/export/sections/left-thumb-cmc.json",
+      "sha256": "bb78cc4642b59fad95053ff1ce75e09351b8110076b61f5df53b5aa94e059ace",
+      "bytes": 1436
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/handoff.py",
+      "sha256": "7185e4668ffa3fe6af27b3d3566b929a016eaa8ba813f8a7624615ac64fb4ac8",
+      "bytes": 10779
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/source.vibe",
+      "sha256": "f5e357581069a1b87f24a0dd2ad5e3688147f1f3b977d058dd67f17cccd4f2c8",
+      "bytes": 1268070
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/repack.vibe",
+      "sha256": "2883f4344a209e5fccb27db91e44f574296fdfa97be7ef9dee3d28bb7cd9a729",
+      "bytes": 5965
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-k/geometry/export/whole.10d",
+      "sha256": "08cc72b94876903e187f5d556e3885815ee8bec46624977c13d72352f8de2cd7",
+      "bytes": 1988608
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/native-k/whole-geometric-screen.json",
+      "sha256": "d7bf6ce8b21512f75d1726b826069f6695c759dd82c9e7cba83ca50943c6b9c2",
+      "bytes": 574
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/element.n3",
+      "sha256": "443be92f1f8fb68b2838e79ab846cfab00aa0d4ddd291b2d7e5e790a2fed9fbc",
+      "bytes": 69318
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/element.q42",
+      "sha256": "0e2fd6bfebaa5182d6064d3aaadcb9485b3281d13dd7ba2f00194ddeac4b1d1d",
+      "bytes": 23035
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/element.shacl.ttl",
+      "sha256": "bb3fcf7d69ac61aff3e22e6bed0f90d6378682b8b6ec630cf34521dab77573c5",
+      "bytes": 667
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/element.shex",
+      "sha256": "d799f3268cd4431e0ccc33fced4784ab7be33fff8d955106d002eada42092c67",
+      "bytes": 252
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.q42",
+      "sha256": "059b7160cf123786731f9d21c41a30586e5962a6ccce08dd76000e13fa495999",
+      "bytes": 23035
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/left-carpal-contents-registered.10d",
+      "sha256": "a08813bc7112deeeea79220748c4e4884dc22a78bb23c460059b910c021ce12d",
+      "bytes": 247616
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/left-carpal-contents-registered.sdfb",
+      "sha256": "1466f5d715f402dab55bea8810e2632b7002b670bb3abf9e42667045edb0c0c9",
+      "bytes": 228160
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/left-carpal-interface-registered.10d",
+      "sha256": "a216ffc8bbaf7f5fa40d9b4ecc17a0256db913687c8840b35e9e47594463cf4e",
+      "bytes": 749632
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/left-carpal-interface-registered.sdfb",
+      "sha256": "85a9cadd82f4b12072f1f49b96f5566a0932d83627d50a62e561fc2d9c4d83e0",
+      "bytes": 724672
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/left-carpal-populated-registered.10d",
+      "sha256": "bd01d3ae0a24d900a042559042d599e689b8e5d7d76cce881193a22a601f7431",
+      "bytes": 282176
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/left-carpal-populated-registered.sdfb",
+      "sha256": "4c6e740289d313100c2112e6b4c2bab8c5a2540dd2e37c4d268d190e029b2c77",
+      "bytes": 232768
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/left-midcarpal-registered.10d",
+      "sha256": "967890782b7b12a3368cb11a7245d11bcaee027f4cc73c4a6e7e131c5ce5d869",
+      "bytes": 246784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/left-midcarpal-registered.sdfb",
+      "sha256": "f5cbab5e695059d42ed09e56fa8678879ba931dbcf4c6002e6861498445eea1c",
+      "bytes": 230464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/left-radiocarpal-registered.10d",
+      "sha256": "586fa4026089bbc42aab802bd52bdcd6594f1e54e017d1ca3eb6c143f27c9311",
+      "bytes": 256000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/left-radiocarpal-registered.sdfb",
+      "sha256": "9a1ff4e3223001029f46c881ad20009c7c4198f565129187ae0518d5ff59e42b",
+      "bytes": 239680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/left-thumb-cmc-registered.10d",
+      "sha256": "8a54954b346e581e7554c678dfa509c86712273a49d34624d268f12772831034",
+      "bytes": 132736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/left-thumb-cmc-registered.sdfb",
+      "sha256": "e8726c72c95b9eac2505ff6d2583953a4a6bc7684c8e3d8e8b8039852b59fb0d",
+      "bytes": 116416
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/manifest.q42.yaml",
+      "sha256": "923e4166a284fccf83de4512927401f4f60d3b0d8fd934fb1789db05d0bdb9c6",
+      "bytes": 1215
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/partonomy-rules.n3",
+      "sha256": "ed3b05d54828088320e9ee93757122ec8856b93592e543c52e449f521b7cb802",
+      "bytes": 387
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/right-carpal-contents-registered.10d",
+      "sha256": "abd6136af91afa64485de5a4ff678e4da381dfec043c2a1210bb37c198ea32b1",
+      "bytes": 247616
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/right-carpal-contents-registered.sdfb",
+      "sha256": "13bad687d689440b3becaa8ae448fadcde05588cd85fd7c44b2e83a2a5861b88",
+      "bytes": 228160
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/right-carpal-interface-registered.10d",
+      "sha256": "847fb83dc84cc5d1d5b0ea4c77c75d8ed746eadb64628d0fa6cd083e3abe6dcd",
+      "bytes": 741568
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/right-carpal-interface-registered.sdfb",
+      "sha256": "5a46f17a77588a3417f0a8c83686f7b4fef8fe91840a5ceefaa5cb34f6a3ea5c",
+      "bytes": 716608
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/right-carpal-populated-registered.10d",
+      "sha256": "09e702dbda8082d5899ec56b07df8a517b4785dc884984d139c6d5bee878c05e",
+      "bytes": 282176
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/right-carpal-populated-registered.sdfb",
+      "sha256": "3b6fea929393739d7092a818479a2063ecbfdaf7637bf5f8798f59142a6054c4",
+      "bytes": 232768
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/right-midcarpal-registered.10d",
+      "sha256": "fa7bf02f7dca01d135a007028420dfe82bf063eec0231ac2e77caecdfdbd26ac",
+      "bytes": 246784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/right-midcarpal-registered.sdfb",
+      "sha256": "8c0498d4ffa21284c42626aa51cbaf4032b539956d8b023d8c78a084c34d3450",
+      "bytes": 230464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/right-radiocarpal-registered.10d",
+      "sha256": "d642c20bfca2e79afc298f005291ad5cec6abb208337fd924722c2155058fac2",
+      "bytes": 256000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/right-radiocarpal-registered.sdfb",
+      "sha256": "00802bde708c497a78c5dccd17ec5e052e4a16fee1f0d7dc93ae36ab810e1bcf",
+      "bytes": 239680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/right-thumb-cmc-registered.10d",
+      "sha256": "3ef26ff9bd5ac5265113f235e4467b2c7e4317a5c04936bb0c3ccff9c5d781f7",
+      "bytes": 132736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/right-thumb-cmc-registered.sdfb",
+      "sha256": "4adfb9bb732c5f513cbace4ad9a4d5674e3590558080fd1ff87506d673eb2bf1",
+      "bytes": 116416
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/semantic-parity.json",
+      "sha256": "f666add0732f26b519585681e69988210635e71aa0c00016325dd970680f612a",
+      "bytes": 7766
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/source-register.json",
+      "sha256": "7935549d7a5ee58482e53771d948ebb4c5e28f3313afa50fd49410a57d1cfc2e",
+      "bytes": 30442
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/species.md",
+      "sha256": "56ae80642cfa4cc2a64aa427d26e118d843b8e230576b7e4f938eb1a40e9fc23",
+      "bytes": 1639
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/author.py",
+      "sha256": "b530bf5aecb3a151c0ed232aa5c14a6062745fc2801e526dcb714bfe862577d0",
+      "bytes": 22338
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/complete.py",
+      "sha256": "975ee88f6dc8540021fda71416957b39735bffd8f57c242feafb07b598efff58",
+      "bytes": 6858
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/gross-reference.vibe",
+      "sha256": "618a90503f63f3e0b5c461bd62e93099855c92dca9117b3829995c05caeb2f85",
+      "bytes": 1225077
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/index-pip-pose.vibe",
+      "sha256": "47daac2136ce7d9b69e3140366489b22f5bc42e4d8ddb7797a28a4226d2003ac",
+      "bytes": 132423
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/left-carpal-contents.vibe",
+      "sha256": "80054126b8ab9eeb3eea77811235a4a0c51dc0103d1b534083f277a6ed6b137a",
+      "bytes": 31560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/left-carpal-interface.vibe",
+      "sha256": "72b30917b3841dbd330b2783b84ae022fdbdee17280033cda8b13bc897b3336c",
+      "bytes": 46763
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/left-carpal-populated.vibe",
+      "sha256": "3cec5b9ea991848e138038e462e105e168009a766f25d838e04eef7df1e95ee4",
+      "bytes": 105306
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/left-midcarpal.vibe",
+      "sha256": "4bb77b538f2b21d34a1ababcac2c3fc2d521f02e4ad3c5def9a619176da9f4ef",
+      "bytes": 27555
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/left-radiocarpal.vibe",
+      "sha256": "06654f017d25b8626b1307647772abda3cb306379f0652dc9489bf66c9333f4a",
+      "bytes": 27714
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/left-thumb-cmc.vibe",
+      "sha256": "5fdd40c1ebb498ad23f7d7582e8a4e8feb68d6ab2a97e5f9b35ce20c83ca2e83",
+      "bytes": 27585
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/motion.py",
+      "sha256": "f3d745fd205afe9622c69b1361b333c9031dc0deaf5a6f47c037444dc872624f",
+      "bytes": 964
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/native_cap_audit.py",
+      "sha256": "2efdfcefa74c8369a3aa6c0b32040edf187d2e2041460c1abcde9e8121d20556",
+      "bytes": 12376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/physical.py",
+      "sha256": "d18584ed88d35d2dc1aee7069bb44a27bfacbc60be502eaa443214279d073efd",
+      "bytes": 11534
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/right-carpal-contents.vibe",
+      "sha256": "bddd83e1c9db37dafc401166542f74a7fac4c4672dbb3835ecd4244b7ef918be",
+      "bytes": 30753
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/right-carpal-interface.vibe",
+      "sha256": "b4ebf8a48171c02cf98b98c7ec3185f5b5fff323e99c6ac116a6a6549abeff4d",
+      "bytes": 45437
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/right-carpal-populated.vibe",
+      "sha256": "b968f6315e9149e00718a4b089031f9801ec76fb1897785bf3207002cf5f499c",
+      "bytes": 102441
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/right-midcarpal.vibe",
+      "sha256": "3f640da476ab1fe0c349e1c1b450dfb43fe6648272a59a2f3e8a709486b1da9a",
+      "bytes": 26897
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/right-radiocarpal.vibe",
+      "sha256": "611ea6c69445edd27e1749b6bb599cdbfd6cb171710f300e6555fb7933553f16",
+      "bytes": 27056
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/right-thumb-cmc.vibe",
+      "sha256": "d6587f489b24e8dbfb7ca39539c0dcbce93e8666c6a9aa97022e4cb856124472",
+      "bytes": 26927
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/semantics.py",
+      "sha256": "10c5927b17be0958954d5fc1a703e818b249d965108937d72eaddd7fc3a3344d",
+      "bytes": 11530
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/authoring/whole.vibe",
+      "sha256": "f5e357581069a1b87f24a0dd2ad5e3688147f1f3b977d058dd67f17cccd4f2c8",
+      "bytes": 1268070
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/motion/left-index-pip-flexion.10d",
+      "sha256": "aa73bd8155afdb3833e50fe662394aa76256ed2b3c772bcce691964505ffe510",
+      "bytes": 19712
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/motion/left-index-pip-rest.10d",
+      "sha256": "8a3b85ca2b2520389dff0b236e4389a1b8ee20c3cb202412e33b13a3ea14fe17",
+      "bytes": 19712
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/motion/right-index-pip-flexion.10d",
+      "sha256": "d34aae503d5fce57ab2730b501d9f93de61ceb3670622cbde155859944f5c98a",
+      "bytes": 19712
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/motion/right-index-pip-rest.10d",
+      "sha256": "5e9c485cd2871b6478d02a9cb70516ea70681edd20e15386f0060bc6cf0f0824",
+      "bytes": 19712
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/regions/left_side.10d",
+      "sha256": "0cad1e4410cf595721e5300dd5364f9b8a35ed0f9907b413811c80b12775870e",
+      "bytes": 996096
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/regions/right_side.10d",
+      "sha256": "8ab93e85ba653fc7243d8fb5d708744155596696c013999d4cf17d5d6bd69357",
+      "bytes": 996096
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/rights/authorship.n3",
+      "sha256": "040ded73a84d546f70beaa494cd716398e7dbaf33d96f88797f484cc68fa392d",
+      "bytes": 633
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/sections/axial-bilateral-roofed-carpal-tunnels.json",
+      "sha256": "e04d43f9261ee786364a77b8362c620e6e139eff50d0f7843d2252ed0f45ec49",
+      "bytes": 1419
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/sections/coronal-bilateral-radiocarpal-midcarpal-mcp.json",
+      "sha256": "df3cdf43be441bec5e793c7734ac4af205d48bf1f491b0ff227037e1cd824695",
+      "bytes": 1421
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/sections/left-carpal-contents.json",
+      "sha256": "4f452ffa8a256167e14e9d4214f10f7277d5de1233d90bdfc6b67636effd6700",
+      "bytes": 1076
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/sections/left-carpal-interface.json",
+      "sha256": "eff9822314cec64259e20d54eac0d83974fe270b9938099beeb506d197013a27",
+      "bytes": 1444
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/sections/left-carpal-populated.json",
+      "sha256": "9df799eb3304e3583cf92e9b511502b970de9dd9e9515c1d37b9ee290bbe5b13",
+      "bytes": 1073
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/sections/left-midcarpal.json",
+      "sha256": "68bb50a3b46cda6188e11d0d9406fa0f602f5336c8ddfa501998e24943c109b6",
+      "bytes": 1437
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/sections/left-radiocarpal.json",
+      "sha256": "47f72f3b34e4413dd4ed12ce30e4cfdf01ca4d3fe70b4427f4e8ca2ebc20fd47",
+      "bytes": 1434
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/sections/left-thumb-cmc.json",
+      "sha256": "bb78cc4642b59fad95053ff1ce75e09351b8110076b61f5df53b5aa94e059ace",
+      "bytes": 1436
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/sections/right-carpal-contents.json",
+      "sha256": "0bff91df2d758477131d00d91017ea84aee54fbb90f5005cc2f544061b517386",
+      "bytes": 1076
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/sections/right-carpal-interface.json",
+      "sha256": "3d8db04bff285e08252b03c0c68306de50461c2645fc7dd451d13db688dec6c6",
+      "bytes": 1444
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/sections/right-carpal-populated.json",
+      "sha256": "d1e3451b08937a4e74546eee15d7cddbcec26c0e36c7401f49dd32b1d80b5bea",
+      "bytes": 1073
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/sections/right-midcarpal.json",
+      "sha256": "046302181a3e93774cbc8cbae5a2de0facc9da2e0aef679d2369d0f9ac0cfd1e",
+      "bytes": 1437
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/sections/right-radiocarpal.json",
+      "sha256": "41252dc2e722e2cceaea5c929a3492c14ee18fa4a7c80b3ce70252261b5a3075",
+      "bytes": 1434
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/sections/right-thumb-cmc.json",
+      "sha256": "ea8312699dd0946814214c2381988c151a1b1ae3884c5fcc78a178f5b5925386",
+      "bytes": 1436
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/export/sections/sagittal-radiocarpal-capitate-third-ray.json",
+      "sha256": "13a970945c187a68203fa1291f359539aa866dc8ce4bfe36adddce9c05affdf5",
+      "bytes": 1073
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/supplementary/left_side.log",
+      "sha256": "a0a2c41821d157d308156b86a19ee76ea92b2544bb37c39c4b57e9886172868b",
+      "bytes": 141
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/supplementary/right_side.log",
+      "sha256": "67abf24b3a08a85ddea983a4b0d57c0e907a39dbb9291ce80f26c4fb827d2bea",
+      "bytes": 142
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/supplementary/left_side/front-view-assumed.png",
+      "sha256": "82799c7e0f75c4c4bb647cf2f9dbc79f0d8a034543855804bf91f041c10c4f02",
+      "bytes": 255398
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/supplementary/left_side/index.html",
+      "sha256": "e8aeb8118319a809c5b25060e97b0ac2733b0871d46986277a74ba787f49ce5b",
+      "bytes": 994748
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/supplementary/left_side/review-receipt.json",
+      "sha256": "d3b213f5b8a841171fdc3dc2edbd87604930852d6ade5f2a9c9777b2c41ae0f8",
+      "bytes": 3752
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/supplementary/left_side/side-view-assumed.png",
+      "sha256": "4fffc6a227a3d0b66142fec5fa425e6891eb0a20f1ebf764da06d1ff4f719672",
+      "bytes": 183428
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/supplementary/left_side/three-quarter-view-assumed.png",
+      "sha256": "a539f4cb21a1bfad1e082d54866482c3e5eba216805cdcadcc96c2e0d482c57f",
+      "bytes": 290313
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/supplementary/right_side/front-view-assumed.png",
+      "sha256": "99fea2974c3dd5d73e375ab854ce35a2e1844edd5d6f94a3ca3f371a900c9dfc",
+      "bytes": 250449
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/supplementary/right_side/index.html",
+      "sha256": "a9fe563f0a4e79789e35e0206c191ea451aa20b721ab926b6d63d9b026dad0ac",
+      "bytes": 1027974
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/supplementary/right_side/review-receipt.json",
+      "sha256": "4ca2e602f581dc018404eec6b7baa40787cf0ba0778b47f95b3d955896d83099",
+      "bytes": 3747
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/supplementary/right_side/side-view-assumed.png",
+      "sha256": "f62bf44a586c83ce74f75d5864d1cd776b1132aa60d2eb1ccb1eb85fe621a865",
+      "bytes": 202504
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave79/limb-hand-joints-bilateral-r4/canonical/supplementary/right_side/three-quarter-view-assumed.png",
+      "sha256": "34e499ba86e00cd624fa1913f9d7a4aec6d1078a16d64cc80873846eedf23d68",
+      "bytes": 301107
+    }
+  ]
+}

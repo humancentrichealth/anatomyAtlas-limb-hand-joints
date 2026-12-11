@@ -1,0 +1,2213 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4",
+  "handoff_bytes": 93147,
+  "handoff_sha256": "003e5e79f94ec1e1784e3bc448841640a953914020ea36e30ce2f613e6e71f43",
+  "checked_at": "2026-11-30T06:48:31.282881+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\selection.json",
+      "bytes": 9536,
+      "sha256": "41a7d926a85dfc13b8f9275429eb618b7f54ccbe13dd6bf7a5e16b144e42f1f6",
+      "claimed": "41a7d926a85dfc13b8f9275429eb618b7f54ccbe13dd6bf7a5e16b144e42f1f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.hmc",
+      "bytes": 31675610,
+      "sha256": "188a5cc5ed2d5fd8f10acc652db9b24117ca15c033d107f68437b1a5791a6517",
+      "claimed": "188a5cc5ed2d5fd8f10acc652db9b24117ca15c033d107f68437b1a5791a6517"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.10d",
+      "bytes": 2397312,
+      "sha256": "e75405bb088b7120423883a377af65c79c13948677125f6e896e1d65b41d64da",
+      "claimed": "e75405bb088b7120423883a377af65c79c13948677125f6e896e1d65b41d64da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.sdfb",
+      "bytes": 360640,
+      "sha256": "9baa3d01dcaee9770b0ec3717ba91dc5493d8143abd9571ac8f4fb5943a501cb",
+      "claimed": "9baa3d01dcaee9770b0ec3717ba91dc5493d8143abd9571ac8f4fb5943a501cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.hmc",
+      "bytes": 31675610,
+      "sha256": "188a5cc5ed2d5fd8f10acc652db9b24117ca15c033d107f68437b1a5791a6517",
+      "claimed": "188a5cc5ed2d5fd8f10acc652db9b24117ca15c033d107f68437b1a5791a6517"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.q42",
+      "bytes": 23035,
+      "sha256": "059b7160cf123786731f9d21c41a30586e5962a6ccce08dd76000e13fa495999",
+      "claimed": "059b7160cf123786731f9d21c41a30586e5962a6ccce08dd76000e13fa495999"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\element.q42",
+      "bytes": 23035,
+      "sha256": "0e2fd6bfebaa5182d6064d3aaadcb9485b3281d13dd7ba2f00194ddeac4b1d1d",
+      "claimed": "0e2fd6bfebaa5182d6064d3aaadcb9485b3281d13dd7ba2f00194ddeac4b1d1d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 330589,
+      "sha256": "5b3f41af25676f74df9229415c319e07aac0872ab2ab656faf163abe16ad8e8e",
+      "claimed": "5b3f41af25676f74df9229415c319e07aac0872ab2ab656faf163abe16ad8e8e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 192021,
+      "sha256": "5e1b0460222af64fd2980a6fe395fbb38b8bb0eaa4126bab2d5826b63f8810c0",
+      "claimed": "5e1b0460222af64fd2980a6fe395fbb38b8bb0eaa4126bab2d5826b63f8810c0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 400944,
+      "sha256": "5d806097eaa9deb6d12eb2b22ce2c6e062e19776992950f6a8784ed8919ffb5c",
+      "claimed": "5d806097eaa9deb6d12eb2b22ce2c6e062e19776992950f6a8784ed8919ffb5c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\geometry-qualification.json",
+      "bytes": 51579,
+      "sha256": "21e5af8cf2b1abefee25b2cc24d2823523c3a2b61b8d349a5ecea75a522577c2",
+      "claimed": "21e5af8cf2b1abefee25b2cc24d2823523c3a2b61b8d349a5ecea75a522577c2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\target-and-plane-qualification.json",
+      "bytes": 49512,
+      "sha256": "0a1207f8f11cd44c17ac5aedbdb214d24aeedfcc636d29ef61f4f55ac48bfaa3",
+      "claimed": "0a1207f8f11cd44c17ac5aedbdb214d24aeedfcc636d29ef61f4f55ac48bfaa3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\model-validation.json",
+      "bytes": 7757,
+      "sha256": "91976a02fdcfc5f19d28b729764d333c2408dd597f94a35acb9342ef10ec89f5",
+      "claimed": "91976a02fdcfc5f19d28b729764d333c2408dd597f94a35acb9342ef10ec89f5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\parameter-ledger.json",
+      "bytes": 4357,
+      "sha256": "4a73ce710f53bec569389615007cc490062b5efe76d0ae4fcfb509202a594a48",
+      "claimed": "4a73ce710f53bec569389615007cc490062b5efe76d0ae4fcfb509202a594a48"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\semantic-parity.json",
+      "bytes": 7766,
+      "sha256": "f666add0732f26b519585681e69988210635e71aa0c00016325dd970680f612a",
+      "claimed": "f666add0732f26b519585681e69988210635e71aa0c00016325dd970680f612a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\source-register.json",
+      "bytes": 30442,
+      "sha256": "7935549d7a5ee58482e53771d948ebb4c5e28f3313afa50fd49410a57d1cfc2e",
+      "claimed": "7935549d7a5ee58482e53771d948ebb4c5e28f3313afa50fd49410a57d1cfc2e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\hmc-member-evidence.json",
+      "bytes": 9522,
+      "sha256": "d7c328525207fe5fbe31e0ecaedd8cd7e23db8c84f8eeaf917b5f5ca30f7e3aa",
+      "claimed": "d7c328525207fe5fbe31e0ecaedd8cd7e23db8c84f8eeaf917b5f5ca30f7e3aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\verify-native.json",
+      "bytes": 8445,
+      "sha256": "6f1e9e69caf38268808fd2f97b804222a87d672785854a379d9d5a949ad51321",
+      "claimed": "6f1e9e69caf38268808fd2f97b804222a87d672785854a379d9d5a949ad51321"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\preview\\review-receipt.json",
+      "bytes": 4010,
+      "sha256": "aa0cb65a49bdecd4a920c7b0584ddbd58372e891e60e46328b1320c7a9e7b620",
+      "claimed": "aa0cb65a49bdecd4a920c7b0584ddbd58372e891e60e46328b1320c7a9e7b620"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\review\\left-carpal-interface-physical-qualified.json",
+      "bytes": 14388,
+      "sha256": "13640f0cc4132301c9bc8199099f8fd1d69f746228364a770600b3bb144f598f",
+      "claimed": "13640f0cc4132301c9bc8199099f8fd1d69f746228364a770600b3bb144f598f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\review\\left-midcarpal-physical-qualified.json",
+      "bytes": 3046,
+      "sha256": "5a3f24d8a867364227aa498ce256b7c930f898a20aa0c4177421f032a86ffef6",
+      "claimed": "5a3f24d8a867364227aa498ce256b7c930f898a20aa0c4177421f032a86ffef6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\review\\left-radiocarpal-physical-qualified.json",
+      "bytes": 3055,
+      "sha256": "b20742cd57d5afde8a804e693b83d0162f68aed6d307c35aabce9d1e6a18cda7",
+      "claimed": "b20742cd57d5afde8a804e693b83d0162f68aed6d307c35aabce9d1e6a18cda7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\review\\left-thumb-cmc-physical-qualified.json",
+      "bytes": 3047,
+      "sha256": "7db4d5e5c7c18b9630582291ded6ca2b5ab92b19d0d3b4e457394ea6099a34ef",
+      "claimed": "7db4d5e5c7c18b9630582291ded6ca2b5ab92b19d0d3b4e457394ea6099a34ef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\review\\right-carpal-interface-physical-qualified.json",
+      "bytes": 14343,
+      "sha256": "ac607e1aded4f0f95739914fa9f5c5afb70d1f5734f9b879fdb06d28a3987c7e",
+      "claimed": "ac607e1aded4f0f95739914fa9f5c5afb70d1f5734f9b879fdb06d28a3987c7e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\review\\right-midcarpal-physical-qualified.json",
+      "bytes": 3051,
+      "sha256": "c7ebd439cf7f243f8ea54bf836abfcfdfb84b6cb6d213e3a9b303b51a5e3e66d",
+      "claimed": "c7ebd439cf7f243f8ea54bf836abfcfdfb84b6cb6d213e3a9b303b51a5e3e66d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\review\\right-radiocarpal-physical-qualified.json",
+      "bytes": 3066,
+      "sha256": "b5538b47a4097b03f5b93b897731d6c4053b1e16b4c93a5b27fd38c9160dc4f9",
+      "claimed": "b5538b47a4097b03f5b93b897731d6c4053b1e16b4c93a5b27fd38c9160dc4f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\review\\right-thumb-cmc-physical-qualified.json",
+      "bytes": 3048,
+      "sha256": "adacecedc28fe85e14e197ba4849e3ee8ef1b8e63b137b7b8d607ab32c97dd39",
+      "claimed": "adacecedc28fe85e14e197ba4849e3ee8ef1b8e63b137b7b8d607ab32c97dd39"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-right-carpal-interface\\export\\right-carpal-interface-registered.10d",
+      "bytes": 741568,
+      "sha256": "847fb83dc84cc5d1d5b0ea4c77c75d8ed746eadb64628d0fa6cd083e3abe6dcd",
+      "claimed": "847fb83dc84cc5d1d5b0ea4c77c75d8ed746eadb64628d0fa6cd083e3abe6dcd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-right-carpal-interface\\export\\right-carpal-interface-registered.sdfb",
+      "bytes": 716608,
+      "sha256": "5a46f17a77588a3417f0a8c83686f7b4fef8fe91840a5ceefaa5cb34f6a3ea5c",
+      "claimed": "5a46f17a77588a3417f0a8c83686f7b4fef8fe91840a5ceefaa5cb34f6a3ea5c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-right-carpal-interface\\export\\sections\\right-carpal-interface.json",
+      "bytes": 1444,
+      "sha256": "3d8db04bff285e08252b03c0c68306de50461c2645fc7dd451d13db688dec6c6",
+      "claimed": "3d8db04bff285e08252b03c0c68306de50461c2645fc7dd451d13db688dec6c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-right-carpal-contents\\export\\right-carpal-contents-registered.10d",
+      "bytes": 247616,
+      "sha256": "abd6136af91afa64485de5a4ff678e4da381dfec043c2a1210bb37c198ea32b1",
+      "claimed": "abd6136af91afa64485de5a4ff678e4da381dfec043c2a1210bb37c198ea32b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-right-carpal-contents\\export\\right-carpal-contents-registered.sdfb",
+      "bytes": 228160,
+      "sha256": "13bad687d689440b3becaa8ae448fadcde05588cd85fd7c44b2e83a2a5861b88",
+      "claimed": "13bad687d689440b3becaa8ae448fadcde05588cd85fd7c44b2e83a2a5861b88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-right-carpal-contents\\export\\sections\\right-carpal-contents.json",
+      "bytes": 1076,
+      "sha256": "0bff91df2d758477131d00d91017ea84aee54fbb90f5005cc2f544061b517386",
+      "claimed": "0bff91df2d758477131d00d91017ea84aee54fbb90f5005cc2f544061b517386"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-right-carpal-populated\\export\\right-carpal-populated-registered.10d",
+      "bytes": 282176,
+      "sha256": "09e702dbda8082d5899ec56b07df8a517b4785dc884984d139c6d5bee878c05e",
+      "claimed": "09e702dbda8082d5899ec56b07df8a517b4785dc884984d139c6d5bee878c05e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-right-carpal-populated\\export\\right-carpal-populated-registered.sdfb",
+      "bytes": 232768,
+      "sha256": "3b6fea929393739d7092a818479a2063ecbfdaf7637bf5f8798f59142a6054c4",
+      "claimed": "3b6fea929393739d7092a818479a2063ecbfdaf7637bf5f8798f59142a6054c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-right-carpal-populated\\export\\sections\\right-carpal-populated.json",
+      "bytes": 1073,
+      "sha256": "d1e3451b08937a4e74546eee15d7cddbcec26c0e36c7401f49dd32b1d80b5bea",
+      "claimed": "d1e3451b08937a4e74546eee15d7cddbcec26c0e36c7401f49dd32b1d80b5bea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-left-carpal-interface\\export\\left-carpal-interface-registered.10d",
+      "bytes": 749632,
+      "sha256": "a216ffc8bbaf7f5fa40d9b4ecc17a0256db913687c8840b35e9e47594463cf4e",
+      "claimed": "a216ffc8bbaf7f5fa40d9b4ecc17a0256db913687c8840b35e9e47594463cf4e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-left-carpal-interface\\export\\left-carpal-interface-registered.sdfb",
+      "bytes": 724672,
+      "sha256": "85a9cadd82f4b12072f1f49b96f5566a0932d83627d50a62e561fc2d9c4d83e0",
+      "claimed": "85a9cadd82f4b12072f1f49b96f5566a0932d83627d50a62e561fc2d9c4d83e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-left-carpal-interface\\export\\sections\\left-carpal-interface.json",
+      "bytes": 1444,
+      "sha256": "eff9822314cec64259e20d54eac0d83974fe270b9938099beeb506d197013a27",
+      "claimed": "eff9822314cec64259e20d54eac0d83974fe270b9938099beeb506d197013a27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-left-carpal-contents\\export\\left-carpal-contents-registered.10d",
+      "bytes": 247616,
+      "sha256": "a08813bc7112deeeea79220748c4e4884dc22a78bb23c460059b910c021ce12d",
+      "claimed": "a08813bc7112deeeea79220748c4e4884dc22a78bb23c460059b910c021ce12d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-left-carpal-contents\\export\\left-carpal-contents-registered.sdfb",
+      "bytes": 228160,
+      "sha256": "1466f5d715f402dab55bea8810e2632b7002b670bb3abf9e42667045edb0c0c9",
+      "claimed": "1466f5d715f402dab55bea8810e2632b7002b670bb3abf9e42667045edb0c0c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-left-carpal-contents\\export\\sections\\left-carpal-contents.json",
+      "bytes": 1076,
+      "sha256": "4f452ffa8a256167e14e9d4214f10f7277d5de1233d90bdfc6b67636effd6700",
+      "claimed": "4f452ffa8a256167e14e9d4214f10f7277d5de1233d90bdfc6b67636effd6700"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-left-carpal-populated\\export\\left-carpal-populated-registered.10d",
+      "bytes": 282176,
+      "sha256": "bd01d3ae0a24d900a042559042d599e689b8e5d7d76cce881193a22a601f7431",
+      "claimed": "bd01d3ae0a24d900a042559042d599e689b8e5d7d76cce881193a22a601f7431"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-left-carpal-populated\\export\\left-carpal-populated-registered.sdfb",
+      "bytes": 232768,
+      "sha256": "4c6e740289d313100c2112e6b4c2bab8c5a2540dd2e37c4d268d190e029b2c77",
+      "claimed": "4c6e740289d313100c2112e6b4c2bab8c5a2540dd2e37c4d268d190e029b2c77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-left-carpal-populated\\export\\sections\\left-carpal-populated.json",
+      "bytes": 1073,
+      "sha256": "9df799eb3304e3583cf92e9b511502b970de9dd9e9515c1d37b9ee290bbe5b13",
+      "claimed": "9df799eb3304e3583cf92e9b511502b970de9dd9e9515c1d37b9ee290bbe5b13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-right-radiocarpal\\export\\right-radiocarpal-registered.10d",
+      "bytes": 256000,
+      "sha256": "d642c20bfca2e79afc298f005291ad5cec6abb208337fd924722c2155058fac2",
+      "claimed": "d642c20bfca2e79afc298f005291ad5cec6abb208337fd924722c2155058fac2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-right-radiocarpal\\export\\right-radiocarpal-registered.sdfb",
+      "bytes": 239680,
+      "sha256": "00802bde708c497a78c5dccd17ec5e052e4a16fee1f0d7dc93ae36ab810e1bcf",
+      "claimed": "00802bde708c497a78c5dccd17ec5e052e4a16fee1f0d7dc93ae36ab810e1bcf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-right-radiocarpal\\export\\sections\\right-radiocarpal.json",
+      "bytes": 1434,
+      "sha256": "41252dc2e722e2cceaea5c929a3492c14ee18fa4a7c80b3ce70252261b5a3075",
+      "claimed": "41252dc2e722e2cceaea5c929a3492c14ee18fa4a7c80b3ce70252261b5a3075"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-left-radiocarpal\\export\\left-radiocarpal-registered.10d",
+      "bytes": 256000,
+      "sha256": "586fa4026089bbc42aab802bd52bdcd6594f1e54e017d1ca3eb6c143f27c9311",
+      "claimed": "586fa4026089bbc42aab802bd52bdcd6594f1e54e017d1ca3eb6c143f27c9311"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-left-radiocarpal\\export\\left-radiocarpal-registered.sdfb",
+      "bytes": 239680,
+      "sha256": "9a1ff4e3223001029f46c881ad20009c7c4198f565129187ae0518d5ff59e42b",
+      "claimed": "9a1ff4e3223001029f46c881ad20009c7c4198f565129187ae0518d5ff59e42b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-left-radiocarpal\\export\\sections\\left-radiocarpal.json",
+      "bytes": 1434,
+      "sha256": "47f72f3b34e4413dd4ed12ce30e4cfdf01ca4d3fe70b4427f4e8ca2ebc20fd47",
+      "claimed": "47f72f3b34e4413dd4ed12ce30e4cfdf01ca4d3fe70b4427f4e8ca2ebc20fd47"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-right-midcarpal\\export\\right-midcarpal-registered.10d",
+      "bytes": 246784,
+      "sha256": "fa7bf02f7dca01d135a007028420dfe82bf063eec0231ac2e77caecdfdbd26ac",
+      "claimed": "fa7bf02f7dca01d135a007028420dfe82bf063eec0231ac2e77caecdfdbd26ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-right-midcarpal\\export\\right-midcarpal-registered.sdfb",
+      "bytes": 230464,
+      "sha256": "8c0498d4ffa21284c42626aa51cbaf4032b539956d8b023d8c78a084c34d3450",
+      "claimed": "8c0498d4ffa21284c42626aa51cbaf4032b539956d8b023d8c78a084c34d3450"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-right-midcarpal\\export\\sections\\right-midcarpal.json",
+      "bytes": 1437,
+      "sha256": "046302181a3e93774cbc8cbae5a2de0facc9da2e0aef679d2369d0f9ac0cfd1e",
+      "claimed": "046302181a3e93774cbc8cbae5a2de0facc9da2e0aef679d2369d0f9ac0cfd1e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-left-midcarpal\\export\\left-midcarpal-registered.10d",
+      "bytes": 246784,
+      "sha256": "967890782b7b12a3368cb11a7245d11bcaee027f4cc73c4a6e7e131c5ce5d869",
+      "claimed": "967890782b7b12a3368cb11a7245d11bcaee027f4cc73c4a6e7e131c5ce5d869"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-left-midcarpal\\export\\left-midcarpal-registered.sdfb",
+      "bytes": 230464,
+      "sha256": "f5cbab5e695059d42ed09e56fa8678879ba931dbcf4c6002e6861498445eea1c",
+      "claimed": "f5cbab5e695059d42ed09e56fa8678879ba931dbcf4c6002e6861498445eea1c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-left-midcarpal\\export\\sections\\left-midcarpal.json",
+      "bytes": 1437,
+      "sha256": "68bb50a3b46cda6188e11d0d9406fa0f602f5336c8ddfa501998e24943c109b6",
+      "claimed": "68bb50a3b46cda6188e11d0d9406fa0f602f5336c8ddfa501998e24943c109b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-right-thumb-cmc\\export\\right-thumb-cmc-registered.10d",
+      "bytes": 132736,
+      "sha256": "3ef26ff9bd5ac5265113f235e4467b2c7e4317a5c04936bb0c3ccff9c5d781f7",
+      "claimed": "3ef26ff9bd5ac5265113f235e4467b2c7e4317a5c04936bb0c3ccff9c5d781f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-right-thumb-cmc\\export\\right-thumb-cmc-registered.sdfb",
+      "bytes": 116416,
+      "sha256": "4adfb9bb732c5f513cbace4ad9a4d5674e3590558080fd1ff87506d673eb2bf1",
+      "claimed": "4adfb9bb732c5f513cbace4ad9a4d5674e3590558080fd1ff87506d673eb2bf1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-right-thumb-cmc\\export\\sections\\right-thumb-cmc.json",
+      "bytes": 1436,
+      "sha256": "ea8312699dd0946814214c2381988c151a1b1ae3884c5fcc78a178f5b5925386",
+      "claimed": "ea8312699dd0946814214c2381988c151a1b1ae3884c5fcc78a178f5b5925386"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-left-thumb-cmc\\export\\left-thumb-cmc-registered.10d",
+      "bytes": 132736,
+      "sha256": "8a54954b346e581e7554c678dfa509c86712273a49d34624d268f12772831034",
+      "claimed": "8a54954b346e581e7554c678dfa509c86712273a49d34624d268f12772831034"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-left-thumb-cmc\\export\\left-thumb-cmc-registered.sdfb",
+      "bytes": 116416,
+      "sha256": "e8726c72c95b9eac2505ff6d2583953a4a6bc7684c8e3d8e8b8039852b59fb0d",
+      "claimed": "e8726c72c95b9eac2505ff6d2583953a4a6bc7684c8e3d8e8b8039852b59fb0d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-left-thumb-cmc\\export\\sections\\left-thumb-cmc.json",
+      "bytes": 1436,
+      "sha256": "bb78cc4642b59fad95053ff1ce75e09351b8110076b61f5df53b5aa94e059ace",
+      "claimed": "bb78cc4642b59fad95053ff1ce75e09351b8110076b61f5df53b5aa94e059ace"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\handoff.py",
+      "bytes": 10779,
+      "sha256": "7185e4668ffa3fe6af27b3d3566b929a016eaa8ba813f8a7624615ac64fb4ac8",
+      "claimed": "7185e4668ffa3fe6af27b3d3566b929a016eaa8ba813f8a7624615ac64fb4ac8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\source.vibe",
+      "bytes": 1268070,
+      "sha256": "f5e357581069a1b87f24a0dd2ad5e3688147f1f3b977d058dd67f17cccd4f2c8",
+      "claimed": "f5e357581069a1b87f24a0dd2ad5e3688147f1f3b977d058dd67f17cccd4f2c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\repack.vibe",
+      "bytes": 5965,
+      "sha256": "2883f4344a209e5fccb27db91e44f574296fdfa97be7ef9dee3d28bb7cd9a729",
+      "claimed": "2883f4344a209e5fccb27db91e44f574296fdfa97be7ef9dee3d28bb7cd9a729"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-k\\geometry\\export\\whole.10d",
+      "bytes": 1988608,
+      "sha256": "08cc72b94876903e187f5d556e3885815ee8bec46624977c13d72352f8de2cd7",
+      "claimed": "08cc72b94876903e187f5d556e3885815ee8bec46624977c13d72352f8de2cd7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-k\\whole-geometric-screen.json",
+      "bytes": 574,
+      "sha256": "d7bf6ce8b21512f75d1726b826069f6695c759dd82c9e7cba83ca50943c6b9c2",
+      "claimed": "d7bf6ce8b21512f75d1726b826069f6695c759dd82c9e7cba83ca50943c6b9c2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\element.n3",
+      "bytes": 69318,
+      "sha256": "443be92f1f8fb68b2838e79ab846cfab00aa0d4ddd291b2d7e5e790a2fed9fbc",
+      "claimed": "443be92f1f8fb68b2838e79ab846cfab00aa0d4ddd291b2d7e5e790a2fed9fbc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\element.q42",
+      "bytes": 23035,
+      "sha256": "0e2fd6bfebaa5182d6064d3aaadcb9485b3281d13dd7ba2f00194ddeac4b1d1d",
+      "claimed": "0e2fd6bfebaa5182d6064d3aaadcb9485b3281d13dd7ba2f00194ddeac4b1d1d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\element.shacl.ttl",
+      "bytes": 667,
+      "sha256": "bb3fcf7d69ac61aff3e22e6bed0f90d6378682b8b6ec630cf34521dab77573c5",
+      "claimed": "bb3fcf7d69ac61aff3e22e6bed0f90d6378682b8b6ec630cf34521dab77573c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\element.shex",
+      "bytes": 252,
+      "sha256": "d799f3268cd4431e0ccc33fced4784ab7be33fff8d955106d002eada42092c67",
+      "claimed": "d799f3268cd4431e0ccc33fced4784ab7be33fff8d955106d002eada42092c67"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.q42",
+      "bytes": 23035,
+      "sha256": "059b7160cf123786731f9d21c41a30586e5962a6ccce08dd76000e13fa495999",
+      "claimed": "059b7160cf123786731f9d21c41a30586e5962a6ccce08dd76000e13fa495999"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\left-carpal-contents-registered.10d",
+      "bytes": 247616,
+      "sha256": "a08813bc7112deeeea79220748c4e4884dc22a78bb23c460059b910c021ce12d",
+      "claimed": "a08813bc7112deeeea79220748c4e4884dc22a78bb23c460059b910c021ce12d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\left-carpal-contents-registered.sdfb",
+      "bytes": 228160,
+      "sha256": "1466f5d715f402dab55bea8810e2632b7002b670bb3abf9e42667045edb0c0c9",
+      "claimed": "1466f5d715f402dab55bea8810e2632b7002b670bb3abf9e42667045edb0c0c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\left-carpal-interface-registered.10d",
+      "bytes": 749632,
+      "sha256": "a216ffc8bbaf7f5fa40d9b4ecc17a0256db913687c8840b35e9e47594463cf4e",
+      "claimed": "a216ffc8bbaf7f5fa40d9b4ecc17a0256db913687c8840b35e9e47594463cf4e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\left-carpal-interface-registered.sdfb",
+      "bytes": 724672,
+      "sha256": "85a9cadd82f4b12072f1f49b96f5566a0932d83627d50a62e561fc2d9c4d83e0",
+      "claimed": "85a9cadd82f4b12072f1f49b96f5566a0932d83627d50a62e561fc2d9c4d83e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\left-carpal-populated-registered.10d",
+      "bytes": 282176,
+      "sha256": "bd01d3ae0a24d900a042559042d599e689b8e5d7d76cce881193a22a601f7431",
+      "claimed": "bd01d3ae0a24d900a042559042d599e689b8e5d7d76cce881193a22a601f7431"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\left-carpal-populated-registered.sdfb",
+      "bytes": 232768,
+      "sha256": "4c6e740289d313100c2112e6b4c2bab8c5a2540dd2e37c4d268d190e029b2c77",
+      "claimed": "4c6e740289d313100c2112e6b4c2bab8c5a2540dd2e37c4d268d190e029b2c77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\left-midcarpal-registered.10d",
+      "bytes": 246784,
+      "sha256": "967890782b7b12a3368cb11a7245d11bcaee027f4cc73c4a6e7e131c5ce5d869",
+      "claimed": "967890782b7b12a3368cb11a7245d11bcaee027f4cc73c4a6e7e131c5ce5d869"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\left-midcarpal-registered.sdfb",
+      "bytes": 230464,
+      "sha256": "f5cbab5e695059d42ed09e56fa8678879ba931dbcf4c6002e6861498445eea1c",
+      "claimed": "f5cbab5e695059d42ed09e56fa8678879ba931dbcf4c6002e6861498445eea1c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\left-radiocarpal-registered.10d",
+      "bytes": 256000,
+      "sha256": "586fa4026089bbc42aab802bd52bdcd6594f1e54e017d1ca3eb6c143f27c9311",
+      "claimed": "586fa4026089bbc42aab802bd52bdcd6594f1e54e017d1ca3eb6c143f27c9311"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\left-radiocarpal-registered.sdfb",
+      "bytes": 239680,
+      "sha256": "9a1ff4e3223001029f46c881ad20009c7c4198f565129187ae0518d5ff59e42b",
+      "claimed": "9a1ff4e3223001029f46c881ad20009c7c4198f565129187ae0518d5ff59e42b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\left-thumb-cmc-registered.10d",
+      "bytes": 132736,
+      "sha256": "8a54954b346e581e7554c678dfa509c86712273a49d34624d268f12772831034",
+      "claimed": "8a54954b346e581e7554c678dfa509c86712273a49d34624d268f12772831034"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\left-thumb-cmc-registered.sdfb",
+      "bytes": 116416,
+      "sha256": "e8726c72c95b9eac2505ff6d2583953a4a6bc7684c8e3d8e8b8039852b59fb0d",
+      "claimed": "e8726c72c95b9eac2505ff6d2583953a4a6bc7684c8e3d8e8b8039852b59fb0d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\manifest.q42.yaml",
+      "bytes": 1215,
+      "sha256": "923e4166a284fccf83de4512927401f4f60d3b0d8fd934fb1789db05d0bdb9c6",
+      "claimed": "923e4166a284fccf83de4512927401f4f60d3b0d8fd934fb1789db05d0bdb9c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\partonomy-rules.n3",
+      "bytes": 387,
+      "sha256": "ed3b05d54828088320e9ee93757122ec8856b93592e543c52e449f521b7cb802",
+      "claimed": "ed3b05d54828088320e9ee93757122ec8856b93592e543c52e449f521b7cb802"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\right-carpal-contents-registered.10d",
+      "bytes": 247616,
+      "sha256": "abd6136af91afa64485de5a4ff678e4da381dfec043c2a1210bb37c198ea32b1",
+      "claimed": "abd6136af91afa64485de5a4ff678e4da381dfec043c2a1210bb37c198ea32b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\right-carpal-contents-registered.sdfb",
+      "bytes": 228160,
+      "sha256": "13bad687d689440b3becaa8ae448fadcde05588cd85fd7c44b2e83a2a5861b88",
+      "claimed": "13bad687d689440b3becaa8ae448fadcde05588cd85fd7c44b2e83a2a5861b88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\right-carpal-interface-registered.10d",
+      "bytes": 741568,
+      "sha256": "847fb83dc84cc5d1d5b0ea4c77c75d8ed746eadb64628d0fa6cd083e3abe6dcd",
+      "claimed": "847fb83dc84cc5d1d5b0ea4c77c75d8ed746eadb64628d0fa6cd083e3abe6dcd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\right-carpal-interface-registered.sdfb",
+      "bytes": 716608,
+      "sha256": "5a46f17a77588a3417f0a8c83686f7b4fef8fe91840a5ceefaa5cb34f6a3ea5c",
+      "claimed": "5a46f17a77588a3417f0a8c83686f7b4fef8fe91840a5ceefaa5cb34f6a3ea5c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\right-carpal-populated-registered.10d",
+      "bytes": 282176,
+      "sha256": "09e702dbda8082d5899ec56b07df8a517b4785dc884984d139c6d5bee878c05e",
+      "claimed": "09e702dbda8082d5899ec56b07df8a517b4785dc884984d139c6d5bee878c05e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\right-carpal-populated-registered.sdfb",
+      "bytes": 232768,
+      "sha256": "3b6fea929393739d7092a818479a2063ecbfdaf7637bf5f8798f59142a6054c4",
+      "claimed": "3b6fea929393739d7092a818479a2063ecbfdaf7637bf5f8798f59142a6054c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\right-midcarpal-registered.10d",
+      "bytes": 246784,
+      "sha256": "fa7bf02f7dca01d135a007028420dfe82bf063eec0231ac2e77caecdfdbd26ac",
+      "claimed": "fa7bf02f7dca01d135a007028420dfe82bf063eec0231ac2e77caecdfdbd26ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\right-midcarpal-registered.sdfb",
+      "bytes": 230464,
+      "sha256": "8c0498d4ffa21284c42626aa51cbaf4032b539956d8b023d8c78a084c34d3450",
+      "claimed": "8c0498d4ffa21284c42626aa51cbaf4032b539956d8b023d8c78a084c34d3450"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\right-radiocarpal-registered.10d",
+      "bytes": 256000,
+      "sha256": "d642c20bfca2e79afc298f005291ad5cec6abb208337fd924722c2155058fac2",
+      "claimed": "d642c20bfca2e79afc298f005291ad5cec6abb208337fd924722c2155058fac2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\right-radiocarpal-registered.sdfb",
+      "bytes": 239680,
+      "sha256": "00802bde708c497a78c5dccd17ec5e052e4a16fee1f0d7dc93ae36ab810e1bcf",
+      "claimed": "00802bde708c497a78c5dccd17ec5e052e4a16fee1f0d7dc93ae36ab810e1bcf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\right-thumb-cmc-registered.10d",
+      "bytes": 132736,
+      "sha256": "3ef26ff9bd5ac5265113f235e4467b2c7e4317a5c04936bb0c3ccff9c5d781f7",
+      "claimed": "3ef26ff9bd5ac5265113f235e4467b2c7e4317a5c04936bb0c3ccff9c5d781f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\right-thumb-cmc-registered.sdfb",
+      "bytes": 116416,
+      "sha256": "4adfb9bb732c5f513cbace4ad9a4d5674e3590558080fd1ff87506d673eb2bf1",
+      "claimed": "4adfb9bb732c5f513cbace4ad9a4d5674e3590558080fd1ff87506d673eb2bf1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\semantic-parity.json",
+      "bytes": 7766,
+      "sha256": "f666add0732f26b519585681e69988210635e71aa0c00016325dd970680f612a",
+      "claimed": "f666add0732f26b519585681e69988210635e71aa0c00016325dd970680f612a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\source-register.json",
+      "bytes": 30442,
+      "sha256": "7935549d7a5ee58482e53771d948ebb4c5e28f3313afa50fd49410a57d1cfc2e",
+      "claimed": "7935549d7a5ee58482e53771d948ebb4c5e28f3313afa50fd49410a57d1cfc2e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\species.md",
+      "bytes": 1639,
+      "sha256": "56ae80642cfa4cc2a64aa427d26e118d843b8e230576b7e4f938eb1a40e9fc23",
+      "claimed": "56ae80642cfa4cc2a64aa427d26e118d843b8e230576b7e4f938eb1a40e9fc23"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\author.py",
+      "bytes": 22338,
+      "sha256": "b530bf5aecb3a151c0ed232aa5c14a6062745fc2801e526dcb714bfe862577d0",
+      "claimed": "b530bf5aecb3a151c0ed232aa5c14a6062745fc2801e526dcb714bfe862577d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\complete.py",
+      "bytes": 6858,
+      "sha256": "975ee88f6dc8540021fda71416957b39735bffd8f57c242feafb07b598efff58",
+      "claimed": "975ee88f6dc8540021fda71416957b39735bffd8f57c242feafb07b598efff58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\gross-reference.vibe",
+      "bytes": 1225077,
+      "sha256": "618a90503f63f3e0b5c461bd62e93099855c92dca9117b3829995c05caeb2f85",
+      "claimed": "618a90503f63f3e0b5c461bd62e93099855c92dca9117b3829995c05caeb2f85"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\index-pip-pose.vibe",
+      "bytes": 132423,
+      "sha256": "47daac2136ce7d9b69e3140366489b22f5bc42e4d8ddb7797a28a4226d2003ac",
+      "claimed": "47daac2136ce7d9b69e3140366489b22f5bc42e4d8ddb7797a28a4226d2003ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\left-carpal-contents.vibe",
+      "bytes": 31560,
+      "sha256": "80054126b8ab9eeb3eea77811235a4a0c51dc0103d1b534083f277a6ed6b137a",
+      "claimed": "80054126b8ab9eeb3eea77811235a4a0c51dc0103d1b534083f277a6ed6b137a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\left-carpal-interface.vibe",
+      "bytes": 46763,
+      "sha256": "72b30917b3841dbd330b2783b84ae022fdbdee17280033cda8b13bc897b3336c",
+      "claimed": "72b30917b3841dbd330b2783b84ae022fdbdee17280033cda8b13bc897b3336c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\left-carpal-populated.vibe",
+      "bytes": 105306,
+      "sha256": "3cec5b9ea991848e138038e462e105e168009a766f25d838e04eef7df1e95ee4",
+      "claimed": "3cec5b9ea991848e138038e462e105e168009a766f25d838e04eef7df1e95ee4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\left-midcarpal.vibe",
+      "bytes": 27555,
+      "sha256": "4bb77b538f2b21d34a1ababcac2c3fc2d521f02e4ad3c5def9a619176da9f4ef",
+      "claimed": "4bb77b538f2b21d34a1ababcac2c3fc2d521f02e4ad3c5def9a619176da9f4ef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\left-radiocarpal.vibe",
+      "bytes": 27714,
+      "sha256": "06654f017d25b8626b1307647772abda3cb306379f0652dc9489bf66c9333f4a",
+      "claimed": "06654f017d25b8626b1307647772abda3cb306379f0652dc9489bf66c9333f4a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\left-thumb-cmc.vibe",
+      "bytes": 27585,
+      "sha256": "5fdd40c1ebb498ad23f7d7582e8a4e8feb68d6ab2a97e5f9b35ce20c83ca2e83",
+      "claimed": "5fdd40c1ebb498ad23f7d7582e8a4e8feb68d6ab2a97e5f9b35ce20c83ca2e83"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\motion.py",
+      "bytes": 964,
+      "sha256": "f3d745fd205afe9622c69b1361b333c9031dc0deaf5a6f47c037444dc872624f",
+      "claimed": "f3d745fd205afe9622c69b1361b333c9031dc0deaf5a6f47c037444dc872624f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\native_cap_audit.py",
+      "bytes": 12376,
+      "sha256": "2efdfcefa74c8369a3aa6c0b32040edf187d2e2041460c1abcde9e8121d20556",
+      "claimed": "2efdfcefa74c8369a3aa6c0b32040edf187d2e2041460c1abcde9e8121d20556"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\physical.py",
+      "bytes": 11534,
+      "sha256": "d18584ed88d35d2dc1aee7069bb44a27bfacbc60be502eaa443214279d073efd",
+      "claimed": "d18584ed88d35d2dc1aee7069bb44a27bfacbc60be502eaa443214279d073efd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\right-carpal-contents.vibe",
+      "bytes": 30753,
+      "sha256": "bddd83e1c9db37dafc401166542f74a7fac4c4672dbb3835ecd4244b7ef918be",
+      "claimed": "bddd83e1c9db37dafc401166542f74a7fac4c4672dbb3835ecd4244b7ef918be"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\right-carpal-interface.vibe",
+      "bytes": 45437,
+      "sha256": "b4ebf8a48171c02cf98b98c7ec3185f5b5fff323e99c6ac116a6a6549abeff4d",
+      "claimed": "b4ebf8a48171c02cf98b98c7ec3185f5b5fff323e99c6ac116a6a6549abeff4d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\right-carpal-populated.vibe",
+      "bytes": 102441,
+      "sha256": "b968f6315e9149e00718a4b089031f9801ec76fb1897785bf3207002cf5f499c",
+      "claimed": "b968f6315e9149e00718a4b089031f9801ec76fb1897785bf3207002cf5f499c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\right-midcarpal.vibe",
+      "bytes": 26897,
+      "sha256": "3f640da476ab1fe0c349e1c1b450dfb43fe6648272a59a2f3e8a709486b1da9a",
+      "claimed": "3f640da476ab1fe0c349e1c1b450dfb43fe6648272a59a2f3e8a709486b1da9a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\right-radiocarpal.vibe",
+      "bytes": 27056,
+      "sha256": "611ea6c69445edd27e1749b6bb599cdbfd6cb171710f300e6555fb7933553f16",
+      "claimed": "611ea6c69445edd27e1749b6bb599cdbfd6cb171710f300e6555fb7933553f16"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\right-thumb-cmc.vibe",
+      "bytes": 26927,
+      "sha256": "d6587f489b24e8dbfb7ca39539c0dcbce93e8666c6a9aa97022e4cb856124472",
+      "claimed": "d6587f489b24e8dbfb7ca39539c0dcbce93e8666c6a9aa97022e4cb856124472"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\semantics.py",
+      "bytes": 11530,
+      "sha256": "10c5927b17be0958954d5fc1a703e818b249d965108937d72eaddd7fc3a3344d",
+      "claimed": "10c5927b17be0958954d5fc1a703e818b249d965108937d72eaddd7fc3a3344d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\authoring\\whole.vibe",
+      "bytes": 1268070,
+      "sha256": "f5e357581069a1b87f24a0dd2ad5e3688147f1f3b977d058dd67f17cccd4f2c8",
+      "claimed": "f5e357581069a1b87f24a0dd2ad5e3688147f1f3b977d058dd67f17cccd4f2c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\motion\\left-index-pip-flexion.10d",
+      "bytes": 19712,
+      "sha256": "aa73bd8155afdb3833e50fe662394aa76256ed2b3c772bcce691964505ffe510",
+      "claimed": "aa73bd8155afdb3833e50fe662394aa76256ed2b3c772bcce691964505ffe510"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\motion\\left-index-pip-rest.10d",
+      "bytes": 19712,
+      "sha256": "8a3b85ca2b2520389dff0b236e4389a1b8ee20c3cb202412e33b13a3ea14fe17",
+      "claimed": "8a3b85ca2b2520389dff0b236e4389a1b8ee20c3cb202412e33b13a3ea14fe17"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\motion\\right-index-pip-flexion.10d",
+      "bytes": 19712,
+      "sha256": "d34aae503d5fce57ab2730b501d9f93de61ceb3670622cbde155859944f5c98a",
+      "claimed": "d34aae503d5fce57ab2730b501d9f93de61ceb3670622cbde155859944f5c98a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\motion\\right-index-pip-rest.10d",
+      "bytes": 19712,
+      "sha256": "5e9c485cd2871b6478d02a9cb70516ea70681edd20e15386f0060bc6cf0f0824",
+      "claimed": "5e9c485cd2871b6478d02a9cb70516ea70681edd20e15386f0060bc6cf0f0824"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\regions\\left_side.10d",
+      "bytes": 996096,
+      "sha256": "0cad1e4410cf595721e5300dd5364f9b8a35ed0f9907b413811c80b12775870e",
+      "claimed": "0cad1e4410cf595721e5300dd5364f9b8a35ed0f9907b413811c80b12775870e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\regions\\right_side.10d",
+      "bytes": 996096,
+      "sha256": "8ab93e85ba653fc7243d8fb5d708744155596696c013999d4cf17d5d6bd69357",
+      "claimed": "8ab93e85ba653fc7243d8fb5d708744155596696c013999d4cf17d5d6bd69357"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\rights\\authorship.n3",
+      "bytes": 633,
+      "sha256": "040ded73a84d546f70beaa494cd716398e7dbaf33d96f88797f484cc68fa392d",
+      "claimed": "040ded73a84d546f70beaa494cd716398e7dbaf33d96f88797f484cc68fa392d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\sections\\axial-bilateral-roofed-carpal-tunnels.json",
+      "bytes": 1419,
+      "sha256": "e04d43f9261ee786364a77b8362c620e6e139eff50d0f7843d2252ed0f45ec49",
+      "claimed": "e04d43f9261ee786364a77b8362c620e6e139eff50d0f7843d2252ed0f45ec49"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\sections\\coronal-bilateral-radiocarpal-midcarpal-mcp.json",
+      "bytes": 1421,
+      "sha256": "df3cdf43be441bec5e793c7734ac4af205d48bf1f491b0ff227037e1cd824695",
+      "claimed": "df3cdf43be441bec5e793c7734ac4af205d48bf1f491b0ff227037e1cd824695"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\sections\\left-carpal-contents.json",
+      "bytes": 1076,
+      "sha256": "4f452ffa8a256167e14e9d4214f10f7277d5de1233d90bdfc6b67636effd6700",
+      "claimed": "4f452ffa8a256167e14e9d4214f10f7277d5de1233d90bdfc6b67636effd6700"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\sections\\left-carpal-interface.json",
+      "bytes": 1444,
+      "sha256": "eff9822314cec64259e20d54eac0d83974fe270b9938099beeb506d197013a27",
+      "claimed": "eff9822314cec64259e20d54eac0d83974fe270b9938099beeb506d197013a27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\sections\\left-carpal-populated.json",
+      "bytes": 1073,
+      "sha256": "9df799eb3304e3583cf92e9b511502b970de9dd9e9515c1d37b9ee290bbe5b13",
+      "claimed": "9df799eb3304e3583cf92e9b511502b970de9dd9e9515c1d37b9ee290bbe5b13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\sections\\left-midcarpal.json",
+      "bytes": 1437,
+      "sha256": "68bb50a3b46cda6188e11d0d9406fa0f602f5336c8ddfa501998e24943c109b6",
+      "claimed": "68bb50a3b46cda6188e11d0d9406fa0f602f5336c8ddfa501998e24943c109b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\sections\\left-radiocarpal.json",
+      "bytes": 1434,
+      "sha256": "47f72f3b34e4413dd4ed12ce30e4cfdf01ca4d3fe70b4427f4e8ca2ebc20fd47",
+      "claimed": "47f72f3b34e4413dd4ed12ce30e4cfdf01ca4d3fe70b4427f4e8ca2ebc20fd47"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\sections\\left-thumb-cmc.json",
+      "bytes": 1436,
+      "sha256": "bb78cc4642b59fad95053ff1ce75e09351b8110076b61f5df53b5aa94e059ace",
+      "claimed": "bb78cc4642b59fad95053ff1ce75e09351b8110076b61f5df53b5aa94e059ace"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\sections\\right-carpal-contents.json",
+      "bytes": 1076,
+      "sha256": "0bff91df2d758477131d00d91017ea84aee54fbb90f5005cc2f544061b517386",
+      "claimed": "0bff91df2d758477131d00d91017ea84aee54fbb90f5005cc2f544061b517386"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\sections\\right-carpal-interface.json",
+      "bytes": 1444,
+      "sha256": "3d8db04bff285e08252b03c0c68306de50461c2645fc7dd451d13db688dec6c6",
+      "claimed": "3d8db04bff285e08252b03c0c68306de50461c2645fc7dd451d13db688dec6c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\sections\\right-carpal-populated.json",
+      "bytes": 1073,
+      "sha256": "d1e3451b08937a4e74546eee15d7cddbcec26c0e36c7401f49dd32b1d80b5bea",
+      "claimed": "d1e3451b08937a4e74546eee15d7cddbcec26c0e36c7401f49dd32b1d80b5bea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\sections\\right-midcarpal.json",
+      "bytes": 1437,
+      "sha256": "046302181a3e93774cbc8cbae5a2de0facc9da2e0aef679d2369d0f9ac0cfd1e",
+      "claimed": "046302181a3e93774cbc8cbae5a2de0facc9da2e0aef679d2369d0f9ac0cfd1e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\sections\\right-radiocarpal.json",
+      "bytes": 1434,
+      "sha256": "41252dc2e722e2cceaea5c929a3492c14ee18fa4a7c80b3ce70252261b5a3075",
+      "claimed": "41252dc2e722e2cceaea5c929a3492c14ee18fa4a7c80b3ce70252261b5a3075"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\sections\\right-thumb-cmc.json",
+      "bytes": 1436,
+      "sha256": "ea8312699dd0946814214c2381988c151a1b1ae3884c5fcc78a178f5b5925386",
+      "claimed": "ea8312699dd0946814214c2381988c151a1b1ae3884c5fcc78a178f5b5925386"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\export\\sections\\sagittal-radiocarpal-capitate-third-ray.json",
+      "bytes": 1073,
+      "sha256": "13a970945c187a68203fa1291f359539aa866dc8ce4bfe36adddce9c05affdf5",
+      "claimed": "13a970945c187a68203fa1291f359539aa866dc8ce4bfe36adddce9c05affdf5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\supplementary\\left_side.log",
+      "bytes": 141,
+      "sha256": "a0a2c41821d157d308156b86a19ee76ea92b2544bb37c39c4b57e9886172868b",
+      "claimed": "a0a2c41821d157d308156b86a19ee76ea92b2544bb37c39c4b57e9886172868b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\supplementary\\right_side.log",
+      "bytes": 142,
+      "sha256": "67abf24b3a08a85ddea983a4b0d57c0e907a39dbb9291ce80f26c4fb827d2bea",
+      "claimed": "67abf24b3a08a85ddea983a4b0d57c0e907a39dbb9291ce80f26c4fb827d2bea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\supplementary\\left_side\\front-view-assumed.png",
+      "bytes": 255398,
+      "sha256": "82799c7e0f75c4c4bb647cf2f9dbc79f0d8a034543855804bf91f041c10c4f02",
+      "claimed": "82799c7e0f75c4c4bb647cf2f9dbc79f0d8a034543855804bf91f041c10c4f02"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\supplementary\\left_side\\index.html",
+      "bytes": 994748,
+      "sha256": "e8aeb8118319a809c5b25060e97b0ac2733b0871d46986277a74ba787f49ce5b",
+      "claimed": "e8aeb8118319a809c5b25060e97b0ac2733b0871d46986277a74ba787f49ce5b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\supplementary\\left_side\\review-receipt.json",
+      "bytes": 3752,
+      "sha256": "d3b213f5b8a841171fdc3dc2edbd87604930852d6ade5f2a9c9777b2c41ae0f8",
+      "claimed": "d3b213f5b8a841171fdc3dc2edbd87604930852d6ade5f2a9c9777b2c41ae0f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\supplementary\\left_side\\side-view-assumed.png",
+      "bytes": 183428,
+      "sha256": "4fffc6a227a3d0b66142fec5fa425e6891eb0a20f1ebf764da06d1ff4f719672",
+      "claimed": "4fffc6a227a3d0b66142fec5fa425e6891eb0a20f1ebf764da06d1ff4f719672"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\supplementary\\left_side\\three-quarter-view-assumed.png",
+      "bytes": 290313,
+      "sha256": "a539f4cb21a1bfad1e082d54866482c3e5eba216805cdcadcc96c2e0d482c57f",
+      "claimed": "a539f4cb21a1bfad1e082d54866482c3e5eba216805cdcadcc96c2e0d482c57f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\supplementary\\right_side\\front-view-assumed.png",
+      "bytes": 250449,
+      "sha256": "99fea2974c3dd5d73e375ab854ce35a2e1844edd5d6f94a3ca3f371a900c9dfc",
+      "claimed": "99fea2974c3dd5d73e375ab854ce35a2e1844edd5d6f94a3ca3f371a900c9dfc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\supplementary\\right_side\\index.html",
+      "bytes": 1027974,
+      "sha256": "a9fe563f0a4e79789e35e0206c191ea451aa20b721ab926b6d63d9b026dad0ac",
+      "claimed": "a9fe563f0a4e79789e35e0206c191ea451aa20b721ab926b6d63d9b026dad0ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\supplementary\\right_side\\review-receipt.json",
+      "bytes": 3747,
+      "sha256": "4ca2e602f581dc018404eec6b7baa40787cf0ba0778b47f95b3d955896d83099",
+      "claimed": "4ca2e602f581dc018404eec6b7baa40787cf0ba0778b47f95b3d955896d83099"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\supplementary\\right_side\\side-view-assumed.png",
+      "bytes": 202504,
+      "sha256": "f62bf44a586c83ce74f75d5864d1cd776b1132aa60d2eb1ccb1eb85fe621a865",
+      "claimed": "f62bf44a586c83ce74f75d5864d1cd776b1132aa60d2eb1ccb1eb85fe621a865"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\supplementary\\right_side\\three-quarter-view-assumed.png",
+      "bytes": 301107,
+      "sha256": "34e499ba86e00cd624fa1913f9d7a4aec6d1078a16d64cc80873846eedf23d68",
+      "claimed": "34e499ba86e00cd624fa1913f9d7a4aec6d1078a16d64cc80873846eedf23d68"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.hmc",
+      "bytes": 26130812,
+      "sha256": "70de6aaab2656549d792851b03dcd043393932eb561b5dd384a620ebd67d7f21"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.hmc",
+      "bytes": 26130812,
+      "sha256": "70de6aaab2656549d792851b03dcd043393932eb561b5dd384a620ebd67d7f21"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-wall-1.20\\field-left-carpal-interface\\source-leaf.hmc",
+      "bytes": 3373113,
+      "sha256": "40baffabfe8384e8f79dd1e141369d6dd7f11ffb100021c47269039bc1053808"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-wall-1.20\\field-right-carpal-interface\\source-leaf.hmc",
+      "bytes": 3377214,
+      "sha256": "1cea5a6e9c15aed9ce4a7e8d6ab70f21b54def67cd87cd0d8ec9251cbb709e3b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-wall-1.12\\field-left-carpal-interface\\source-leaf.hmc",
+      "bytes": 3266614,
+      "sha256": "f15ab81845acabfc8b826b01371b5ff16340ee93fd25f2d134798a99589af32e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-wall-1.12\\field-right-carpal-interface\\source-leaf.hmc",
+      "bytes": 3262520,
+      "sha256": "305538414fef443674628fe9b8ebe4680bf175de66774e71971469af6a6ad8b7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-wall-1.06\\field-left-carpal-interface\\source-leaf.hmc",
+      "bytes": 3209266,
+      "sha256": "9103aa867bbd46ec8749a8af3386e1fc08d33de034aa5ffd251662d3aea9f3d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-wall-1.06\\field-right-carpal-interface\\source-leaf.hmc",
+      "bytes": 3221556,
+      "sha256": "ad5ac7471668e04d467c40220b9ab9e25cb38ef5ec8d5ec56f6fdba1d7efbf02"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-narrow\\field-left-carpal-interface\\source-leaf.hmc",
+      "bytes": 2611246,
+      "sha256": "8113607280ab3482ecaebc5f720ed2f5917a91434e0983370677b3b9615b2e6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-narrow\\field-right-carpal-interface\\source-leaf.hmc",
+      "bytes": 2627631,
+      "sha256": "a809c8a7c2f464dc3add981469c03ed9036ebaed040804a1f5f3f2c2ce5ffaee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-motion\\motion\\source-leaf.hmc",
+      "bytes": 234539,
+      "sha256": "b8637c8c876a573ff672e25abcfb149bc88748004015c4c2e0b988e637c1246d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-k\\field-whole\\source-leaf.hmc",
+      "bytes": 4074557,
+      "sha256": "727246fd0c2bb915561baac1cc8cfba0f2ba89b14e11ba7d2228986e8d351a85"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-k\\geometry\\source-leaf.hmc",
+      "bytes": 5233563,
+      "sha256": "6fd36c86c153c71876bd1d538d3cb61586714540f20edc118ad4e90b979a7ecc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-left-carpal-contents\\source-leaf.hmc",
+      "bytes": 526373,
+      "sha256": "b887f79f6b066c07925a9070ab6b328927a3607c45450db714c857b5e41deb1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-left-carpal-interface\\source-leaf.hmc",
+      "bytes": 1542190,
+      "sha256": "f30dda775585e9d11e4409e71bfef1eb41ba3cc01eb23a918d6d190a5f9d9155"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-left-carpal-populated\\source-leaf.hmc",
+      "bytes": 636974,
+      "sha256": "4ae800c04582e96818129ee92f711f7894b4cd397d6826a4b78a83be89b891cf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-right-carpal-contents\\source-leaf.hmc",
+      "bytes": 526376,
+      "sha256": "880557490c59761f51b071cd9ce56f206150f4a435c59f7e21aca7b3355ef8b7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-right-carpal-interface\\source-leaf.hmc",
+      "bytes": 1525808,
+      "sha256": "57a90670ab40476c25682454f2cd1b869acdf502d7fc8bc5a682f68ee0ef1f1b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-right-carpal-populated\\source-leaf.hmc",
+      "bytes": 636978,
+      "sha256": "879368d56e15bc2832aeebedace72fa570d3e972cf6981481b51fdd00258de3a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-whole\\source-leaf.hmc",
+      "bytes": 2686014,
+      "sha256": "d64c79c754e1495ac63613ce12bd9ba03f58b5c2eb96255d85e2e78325e90cf7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\geometry\\source-leaf.hmc",
+      "bytes": 2465556,
+      "sha256": "79efbd0c69a9d98405f3ff8cbf8fbbfde31165f4a03fde2c85ca6cacfb3db501"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-i\\field-left-carpal-contents\\source-leaf.hmc",
+      "bytes": 526370,
+      "sha256": "51ece6bd5277a2e13891791e401db6eeea3ba7a3956c8ffd803043cb244a2c19"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-i\\field-left-carpal-populated\\source-leaf.hmc",
+      "bytes": 636972,
+      "sha256": "30fc211c2325a07244bb9ce842186be4ed5286370852155232a6eaa44fd1ff91"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-i\\field-right-carpal-contents\\source-leaf.hmc",
+      "bytes": 526386,
+      "sha256": "f38c60af692a729535f779da4f6087060384a4f86163dfc5b2d58efe057faed2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-i\\field-right-carpal-populated\\source-leaf.hmc",
+      "bytes": 636984,
+      "sha256": "1e2210c7f6ae826e08169600fe1e0f9f8876f4214234f48a052c049b0397e0f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-h\\field-left-carpal-contents\\source-leaf.hmc",
+      "bytes": 509997,
+      "sha256": "b9b2faf83a864aff1d8868b2b7c9dff5a3c8b8c618fba6884320e860154515c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-h\\field-left-carpal-interface\\source-leaf.hmc",
+      "bytes": 1542192,
+      "sha256": "0e379868f186b1ed48682ef3671f91477c58c5d909674231d94d656cecff1f36"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-h\\field-left-carpal-populated\\source-leaf.hmc",
+      "bytes": 636984,
+      "sha256": "9591d5935da66987bb568a4888bc33596e5c79ca526ba03e77ecda076119baf7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-h\\field-right-carpal-contents\\source-leaf.hmc",
+      "bytes": 510004,
+      "sha256": "ba1eaf88851e5c58f9ac9ba5602d19733d6a6dc4bd2b7b1e5f084ca3f07a1a07"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-h\\field-right-carpal-interface\\source-leaf.hmc",
+      "bytes": 1525815,
+      "sha256": "f41277402801dc5849e5aaca819f1d3e6ab99fb252fb8ac96f34b93d96fb05a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-h\\field-right-carpal-populated\\source-leaf.hmc",
+      "bytes": 632880,
+      "sha256": "e6566deda26fb3cfa7d8eee247454795ab8dbb07e5be5c34824b6e4e9ac0c846"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-h\\field-whole\\source-leaf.hmc",
+      "bytes": 2657341,
+      "sha256": "20854d818a3d33350126fbb4358187ec67443abe7e5ffcf71521cffddaabfafc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-h\\geometry\\source-leaf.hmc",
+      "bytes": 2436869,
+      "sha256": "71d58d5c37304bc88362ee336a4a7292ee32fc3675032d1fd2f1ce879b48283a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-g\\field-left-carpal-contents\\source-leaf.hmc",
+      "bytes": 526379,
+      "sha256": "ee398a9731cea288d5711b1fe0d3689d824a809aba6fbcb7ad0f4e3cabe6748d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-g\\field-left-carpal-interface\\source-leaf.hmc",
+      "bytes": 1542193,
+      "sha256": "1184b3971e9096922e52950327490c81adc9c4e0cf0d734a8c295d41838b1f26"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-g\\field-left-carpal-populated\\source-leaf.hmc",
+      "bytes": 636972,
+      "sha256": "4050a4ba2d15aaa02ee2820469cd61148f4528facfcfecd20a48a3e7537c1bda"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-g\\field-right-carpal-contents\\source-leaf.hmc",
+      "bytes": 526382,
+      "sha256": "1478f1e6aafa0b369f7ef5668b7a860a33aa64eae5538d78d74234eebf453198"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-g\\field-right-carpal-interface\\source-leaf.hmc",
+      "bytes": 1525815,
+      "sha256": "b1eff9bff0a65fd5de7c4562aca146b5bba8da4ae2574a00a72107f923f7f727"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-g\\field-right-carpal-populated\\source-leaf.hmc",
+      "bytes": 632881,
+      "sha256": "fa4b65a2058f03e5586de4d864d5e2672c3e0a6d86aa3cdc509c76ea2e03581c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-g\\field-whole\\source-leaf.hmc",
+      "bytes": 2657328,
+      "sha256": "db83bcce31ed386527c79dea1a9cc08da5d1dbf0b5e16f47f1b5355497c060ef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-g\\geometry\\source-leaf.hmc",
+      "bytes": 2436878,
+      "sha256": "9e5321be9ca80b763a08b872f62eb9802021b878afd0242cfa5b072ccdcf8929"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-f\\field-left-carpal-contents\\source-leaf.hmc",
+      "bytes": 526386,
+      "sha256": "b1622bce6a796283bdf6c30341a40c9f7ba00f260a3b63da58ef24e1ad85d360"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-f\\field-left-carpal-interface\\source-leaf.hmc",
+      "bytes": 1542193,
+      "sha256": "1184b3971e9096922e52950327490c81adc9c4e0cf0d734a8c295d41838b1f26"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-f\\field-left-carpal-populated\\source-leaf.hmc",
+      "bytes": 636980,
+      "sha256": "fc8a4ab5c905812fb34535cea8c9fac2b4a93d14c38acc4f4116a89786dd585a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-f\\field-right-carpal-contents\\source-leaf.hmc",
+      "bytes": 526381,
+      "sha256": "6ff3f1e5a448fa26330cbf91fbec762cc1b9834f182396f9208799e20760e439"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-f\\field-right-carpal-interface\\source-leaf.hmc",
+      "bytes": 1525815,
+      "sha256": "b1eff9bff0a65fd5de7c4562aca146b5bba8da4ae2574a00a72107f923f7f727"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-f\\field-right-carpal-populated\\source-leaf.hmc",
+      "bytes": 632884,
+      "sha256": "7cd70934946df7bfd6ef8ecfe5bcdb6f827929b5913ed258fdf4588beff178bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-f\\field-whole\\source-leaf.hmc",
+      "bytes": 2657337,
+      "sha256": "155ef5772198bd88fb397aaf4fa091b3c9f7df56a6f728b6871ad510c587a6fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-f\\geometry\\source-leaf.hmc",
+      "bytes": 2436876,
+      "sha256": "712007859b4256059ad222eff93e1f23662a436b51b7ff05aea1b4183590912a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-e\\field-left-carpal-contents\\source-leaf.hmc",
+      "bytes": 514090,
+      "sha256": "827eb56a52f2a1a5f85b41a5283c227cb9ca453a8e0da871d0ca4d342781ad7e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-e\\field-left-carpal-interface\\source-leaf.hmc",
+      "bytes": 1529905,
+      "sha256": "e582e812a8998b81658ae3b249c642f1f6998442f17255bfb1cccf7c2a32e6d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-e\\field-left-carpal-populated\\source-leaf.hmc",
+      "bytes": 636979,
+      "sha256": "5c5317d15c2ecf8692066e7ec2c178317a9390dba920dc870dc311844dc802aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-e\\field-right-carpal-contents\\source-leaf.hmc",
+      "bytes": 514098,
+      "sha256": "e85547d0e7caa5002ffda6367b26aa58654cde95228967a7248c5f7a6949703d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-e\\field-right-carpal-interface\\source-leaf.hmc",
+      "bytes": 1521706,
+      "sha256": "b87fc16db1b382551d10ed73ffc844b411f60d90d1dc37fc58268294cab865ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-e\\field-right-carpal-populated\\source-leaf.hmc",
+      "bytes": 632888,
+      "sha256": "66e0618d1ac32cea91cdb24a032286e4f77a68ae35fd68b2e948a15feb79575d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-e\\geometry\\source-leaf.hmc",
+      "bytes": 2436874,
+      "sha256": "64dbb98fddd350476c7348fd6ddd295ca396b0962f4c4760f82d0b1c068bcd3c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-d\\field-left-carpal-interface\\source-leaf.hmc",
+      "bytes": 1505333,
+      "sha256": "70b2dc0681ac3652b9a70548b586d27cbbaefa65a73c783e3aba5dbdfa4ee133"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-d\\field-left-carpal-populated\\source-leaf.hmc",
+      "bytes": 628783,
+      "sha256": "77877172af1ab46d9ed2e96ee6f4eb4d18ddd29f48b76e6592f2b4f8757bc7b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-d\\field-right-carpal-interface\\source-leaf.hmc",
+      "bytes": 1505341,
+      "sha256": "6fb9ef0bf49400a52971f62085e684cb3a33637632c8d417dc0666aed227ad64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-d\\field-right-carpal-populated\\source-leaf.hmc",
+      "bytes": 628788,
+      "sha256": "7eacc2214d4c1836e36ea33bc5b01c9b2c10744e2a7988395d2977784e827084"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-d\\geometry\\source-leaf.hmc",
+      "bytes": 2408207,
+      "sha256": "a81ced1e5c75ac04404c5d0d6fb54aca1381ed43feed3a26ebaa4de092f426ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-centered\\field-left-carpal-interface\\source-leaf.hmc",
+      "bytes": 3061815,
+      "sha256": "4f2436fe971a87fa2327897dbfcfe7359fc5d3edc6261f7aae74e1d005caf307"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-centered\\field-right-carpal-interface\\source-leaf.hmc",
+      "bytes": 3041332,
+      "sha256": "6387903c2e7b8377fe0af6ef81c197d74e5ef47b1cd7983407e9130f5f5ab36c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-c\\field-left-carpal-interface\\source-leaf.hmc",
+      "bytes": 1529900,
+      "sha256": "e3ef1c124c54b325941afc80f2a14d0c1bf0c09827da354bd7d4c89df5013024"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-c\\field-left-carpal-populated\\source-leaf.hmc",
+      "bytes": 653360,
+      "sha256": "5f5a11bfd27a2ad7fd8a61255395933564da9d7003cd7eafe8598489277ff13b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-c\\field-right-carpal-interface\\source-leaf.hmc",
+      "bytes": 1525813,
+      "sha256": "d45a80adfb2004e95a954bcf91dadf6c2328bb899de0b78e16e5a716e8610f1e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-c\\field-right-carpal-populated\\source-leaf.hmc",
+      "bytes": 649267,
+      "sha256": "fa184c9ae587fbc6f11ebacf8187cdc376d3346e48d9590f70b0c723c4075d7e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-c\\geometry-right\\source-leaf.hmc",
+      "bytes": 931413,
+      "sha256": "8f852a5822efef6d554067671a565adb6ebe38c46cff037d43ad008eff21d941"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-b\\field-left-carpal-contents\\source-leaf.hmc",
+      "bytes": 514091,
+      "sha256": "bfc8e2e2d56c48e5bf109dc4e446788dc01d7483a0ca34e708999042ef5d49c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-b\\field-left-carpal-interface\\source-leaf.hmc",
+      "bytes": 550966,
+      "sha256": "c7cec9b143265122196d1c709c8df705700bf468f7f424a478c40c6e95d0f37c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-b\\field-left-carpal-populated\\source-leaf.hmc",
+      "bytes": 653362,
+      "sha256": "d92d7995918ccd8882de6e2702e1d5a26ff129df0cc44d33c4b67f380555c8ed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-b\\field-right-carpal-contents\\source-leaf.hmc",
+      "bytes": 514096,
+      "sha256": "6251dd22933aa60aea1b36c5896868287dda6d01ba508697554aafd4ddb8782c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-b\\field-right-carpal-interface\\source-leaf.hmc",
+      "bytes": 546861,
+      "sha256": "e61731d53fe76213999af9b08d710231f99fa0853365d7cb4a03afd817d4d631"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-b\\field-right-carpal-populated\\source-leaf.hmc",
+      "bytes": 649274,
+      "sha256": "de51cfe1b68212b1a9595639ed6923b0fd6c1b11aea4ed5cfe6967311b33f204"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-b\\geometry-right\\source-leaf.hmc",
+      "bytes": 931412,
+      "sha256": "2d2b4fdf4f4578973fec23da59620b208179045c931384b4514220bda9e47fa7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-left-carpal-contents\\source-leaf.hmc",
+      "bytes": 497710,
+      "sha256": "aa575cb234b962fb191bb6613fb31ec597518fb9e01b69c0255bb8b308caa02f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-left-carpal-interface\\source-leaf.hmc",
+      "bytes": 514097,
+      "sha256": "07b1d37b8c915a6cf4f17b2ce2bfec7f7d4e8b0ba94488b05fb49bf62807b8d7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-left-carpal-populated\\source-leaf.hmc",
+      "bytes": 596024,
+      "sha256": "677d77476817e584b20d51430a37f64c05724a3dc2883cd72e690baeb240e3b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-left-midcarpal\\source-leaf.hmc",
+      "bytes": 526363,
+      "sha256": "d5746c81d979a0af0d2fb836f99e692088d77a358ff50f932bcd60f5f7328999"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-left-radiocarpal\\source-leaf.hmc",
+      "bytes": 542750,
+      "sha256": "d00b0986fd256768bc5a41095746bdcea0af19a8d6a48791b8f354c6840c49db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-left-thumb-cmc\\source-leaf.hmc",
+      "bytes": 296984,
+      "sha256": "852b0c10bd92142a165d5c4441fa9b542f4f4dcb46e2073c597d0213f3d7b27c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-right-carpal-contents\\source-leaf.hmc",
+      "bytes": 497713,
+      "sha256": "09184d160e68e4741e448e5b5ad50d2c687444bf7faa48a8f8b6c9bc2c72f99f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-right-carpal-interface\\source-leaf.hmc",
+      "bytes": 510006,
+      "sha256": "4389657e8c888f15f3c67568378e783af54459e88a8a1fffa169f67caddcf491"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-right-carpal-populated\\source-leaf.hmc",
+      "bytes": 591929,
+      "sha256": "47c894123d9dc01bf0a2e43bbcab66346630fb155621392c49a65d27ddab95e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-right-midcarpal\\source-leaf.hmc",
+      "bytes": 526366,
+      "sha256": "a1eca275312697b21346b30b848d39c78480f7d269fa2b5fdb9fd155b603733e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-right-radiocarpal\\source-leaf.hmc",
+      "bytes": 542754,
+      "sha256": "2bee1f7ff6de613e8d0a422c9e618dbd601ce6534e0825aeba6c79b6d1bf8e7e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-right-thumb-cmc\\source-leaf.hmc",
+      "bytes": 296992,
+      "sha256": "5d613e0c64da9fc91ae1ac76e06ea84b25551ea85ee00b7ce940a76fb95ba665"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.10d",
+      "bytes": 1010816,
+      "sha256": "86a3de11a08a12ec7dd2ba033898a6ba3ec5d840f8ed77bff38db78cb9fbeef9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\left-carpal-contents-registered.10d",
+      "bytes": 247616,
+      "sha256": "a08813bc7112deeeea79220748c4e4884dc22a78bb23c460059b910c021ce12d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\left-carpal-interface-registered.10d",
+      "bytes": 749632,
+      "sha256": "a216ffc8bbaf7f5fa40d9b4ecc17a0256db913687c8840b35e9e47594463cf4e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\left-carpal-populated-registered.10d",
+      "bytes": 282176,
+      "sha256": "bd01d3ae0a24d900a042559042d599e689b8e5d7d76cce881193a22a601f7431"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\left-midcarpal-registered.10d",
+      "bytes": 246784,
+      "sha256": "967890782b7b12a3368cb11a7245d11bcaee027f4cc73c4a6e7e131c5ce5d869"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\left-radiocarpal-registered.10d",
+      "bytes": 256000,
+      "sha256": "586fa4026089bbc42aab802bd52bdcd6594f1e54e017d1ca3eb6c143f27c9311"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\left-thumb-cmc-registered.10d",
+      "bytes": 132736,
+      "sha256": "8a54954b346e581e7554c678dfa509c86712273a49d34624d268f12772831034"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\right-carpal-contents-registered.10d",
+      "bytes": 247616,
+      "sha256": "abd6136af91afa64485de5a4ff678e4da381dfec043c2a1210bb37c198ea32b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\right-carpal-interface-registered.10d",
+      "bytes": 741568,
+      "sha256": "847fb83dc84cc5d1d5b0ea4c77c75d8ed746eadb64628d0fa6cd083e3abe6dcd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\right-carpal-populated-registered.10d",
+      "bytes": 282176,
+      "sha256": "09e702dbda8082d5899ec56b07df8a517b4785dc884984d139c6d5bee878c05e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\right-midcarpal-registered.10d",
+      "bytes": 246784,
+      "sha256": "fa7bf02f7dca01d135a007028420dfe82bf063eec0231ac2e77caecdfdbd26ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\right-radiocarpal-registered.10d",
+      "bytes": 256000,
+      "sha256": "d642c20bfca2e79afc298f005291ad5cec6abb208337fd924722c2155058fac2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\right-thumb-cmc-registered.10d",
+      "bytes": 132736,
+      "sha256": "3ef26ff9bd5ac5265113f235e4467b2c7e4317a5c04936bb0c3ccff9c5d781f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.10d",
+      "bytes": 1010816,
+      "sha256": "86a3de11a08a12ec7dd2ba033898a6ba3ec5d840f8ed77bff38db78cb9fbeef9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\left-carpal-contents-registered.10d",
+      "bytes": 247616,
+      "sha256": "a08813bc7112deeeea79220748c4e4884dc22a78bb23c460059b910c021ce12d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\left-carpal-interface-registered.10d",
+      "bytes": 749632,
+      "sha256": "a216ffc8bbaf7f5fa40d9b4ecc17a0256db913687c8840b35e9e47594463cf4e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\left-carpal-populated-registered.10d",
+      "bytes": 282176,
+      "sha256": "bd01d3ae0a24d900a042559042d599e689b8e5d7d76cce881193a22a601f7431"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\left-midcarpal-registered.10d",
+      "bytes": 246784,
+      "sha256": "967890782b7b12a3368cb11a7245d11bcaee027f4cc73c4a6e7e131c5ce5d869"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\left-radiocarpal-registered.10d",
+      "bytes": 256000,
+      "sha256": "586fa4026089bbc42aab802bd52bdcd6594f1e54e017d1ca3eb6c143f27c9311"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\left-thumb-cmc-registered.10d",
+      "bytes": 132736,
+      "sha256": "8a54954b346e581e7554c678dfa509c86712273a49d34624d268f12772831034"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\right-carpal-contents-registered.10d",
+      "bytes": 247616,
+      "sha256": "abd6136af91afa64485de5a4ff678e4da381dfec043c2a1210bb37c198ea32b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\right-carpal-interface-registered.10d",
+      "bytes": 741568,
+      "sha256": "847fb83dc84cc5d1d5b0ea4c77c75d8ed746eadb64628d0fa6cd083e3abe6dcd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\right-carpal-populated-registered.10d",
+      "bytes": 282176,
+      "sha256": "09e702dbda8082d5899ec56b07df8a517b4785dc884984d139c6d5bee878c05e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\right-midcarpal-registered.10d",
+      "bytes": 246784,
+      "sha256": "fa7bf02f7dca01d135a007028420dfe82bf063eec0231ac2e77caecdfdbd26ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\right-radiocarpal-registered.10d",
+      "bytes": 256000,
+      "sha256": "d642c20bfca2e79afc298f005291ad5cec6abb208337fd924722c2155058fac2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\right-thumb-cmc-registered.10d",
+      "bytes": 132736,
+      "sha256": "3ef26ff9bd5ac5265113f235e4467b2c7e4317a5c04936bb0c3ccff9c5d781f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\motion\\left-index-pip-flexion.10d",
+      "bytes": 19712,
+      "sha256": "aa73bd8155afdb3833e50fe662394aa76256ed2b3c772bcce691964505ffe510"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\motion\\left-index-pip-rest.10d",
+      "bytes": 19712,
+      "sha256": "8a3b85ca2b2520389dff0b236e4389a1b8ee20c3cb202412e33b13a3ea14fe17"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\motion\\right-index-pip-flexion.10d",
+      "bytes": 19712,
+      "sha256": "d34aae503d5fce57ab2730b501d9f93de61ceb3670622cbde155859944f5c98a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\motion\\right-index-pip-rest.10d",
+      "bytes": 19712,
+      "sha256": "5e9c485cd2871b6478d02a9cb70516ea70681edd20e15386f0060bc6cf0f0824"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\regions\\left_side.10d",
+      "bytes": 303296,
+      "sha256": "8d91578f37c09e2b50722c04e23c928c9f4bcf343a6ffd94c476c5837ea3165d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\regions\\right_side.10d",
+      "bytes": 303296,
+      "sha256": "d066138e36689a83d553a3932626496f6555f5770a9b33d07cf28f952b852e15"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\motion\\left-index-pip-flexion.10d",
+      "bytes": 19712,
+      "sha256": "aa73bd8155afdb3833e50fe662394aa76256ed2b3c772bcce691964505ffe510"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\motion\\left-index-pip-rest.10d",
+      "bytes": 19712,
+      "sha256": "8a3b85ca2b2520389dff0b236e4389a1b8ee20c3cb202412e33b13a3ea14fe17"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\motion\\right-index-pip-flexion.10d",
+      "bytes": 19712,
+      "sha256": "d34aae503d5fce57ab2730b501d9f93de61ceb3670622cbde155859944f5c98a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\motion\\right-index-pip-rest.10d",
+      "bytes": 19712,
+      "sha256": "5e9c485cd2871b6478d02a9cb70516ea70681edd20e15386f0060bc6cf0f0824"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\regions\\left_side.10d",
+      "bytes": 303296,
+      "sha256": "8d91578f37c09e2b50722c04e23c928c9f4bcf343a6ffd94c476c5837ea3165d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\regions\\right_side.10d",
+      "bytes": 303296,
+      "sha256": "d066138e36689a83d553a3932626496f6555f5770a9b33d07cf28f952b852e15"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-wall-1.20\\field-right-carpal-interface\\export\\right-carpal-interface-registered.10d",
+      "bytes": 1674112,
+      "sha256": "a5e944cffeb252bf620124a42aaf044ce5aa22865f5cf138ad7b7a54e2912ac0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-wall-1.20\\field-left-carpal-interface\\export\\left-carpal-interface-registered.10d",
+      "bytes": 1668352,
+      "sha256": "20cb9846895a3ccb76ba3936382d2c6ce7716303dd3297cd8e43b553ae87c13a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-wall-1.12\\field-right-carpal-interface\\export\\right-carpal-interface-registered.10d",
+      "bytes": 1616512,
+      "sha256": "393a63b22fb1df3d1406f808104a9dc9d22acbc00373cc2d118e32db7b5d71ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-wall-1.12\\field-left-carpal-interface\\export\\left-carpal-interface-registered.10d",
+      "bytes": 1616512,
+      "sha256": "cc0ffcbec2ffc9f8ad9bee2216e4cc6d32e89a70538c046474ac3d36c13f7dbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-wall-1.06\\field-right-carpal-interface\\export\\right-carpal-interface-registered.10d",
+      "bytes": 1595776,
+      "sha256": "0f76678d184f951b75b452844d529adda0716e6e18f6ea32861acf10a2b00007"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-wall-1.06\\field-left-carpal-interface\\export\\left-carpal-interface-registered.10d",
+      "bytes": 1588864,
+      "sha256": "56e6c9d7792be8123d1314c1fe276eaf2e2bbfacd2ca9f679ce8f935488bb0ab"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-narrow\\field-right-carpal-interface\\export\\right-carpal-interface-registered.10d",
+      "bytes": 1296256,
+      "sha256": "d9f406084e0707aeab3f1948aa08209987a2b3a87dba19b50f5290545206ca3c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-narrow\\field-left-carpal-interface\\export\\left-carpal-interface-registered.10d",
+      "bytes": 1289344,
+      "sha256": "14105a674d70fd755fb1e8fadb46359d5417b7ab0b24326c0db908a657e6c264"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-motion\\motion\\export\\motion\\left-index-pip-flexion.10d",
+      "bytes": 19712,
+      "sha256": "aa73bd8155afdb3833e50fe662394aa76256ed2b3c772bcce691964505ffe510"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-motion\\motion\\export\\motion\\left-index-pip-rest.10d",
+      "bytes": 19712,
+      "sha256": "8a3b85ca2b2520389dff0b236e4389a1b8ee20c3cb202412e33b13a3ea14fe17"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-motion\\motion\\export\\motion\\right-index-pip-flexion.10d",
+      "bytes": 19712,
+      "sha256": "d34aae503d5fce57ab2730b501d9f93de61ceb3670622cbde155859944f5c98a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-motion\\motion\\export\\motion\\right-index-pip-rest.10d",
+      "bytes": 19712,
+      "sha256": "5e9c485cd2871b6478d02a9cb70516ea70681edd20e15386f0060bc6cf0f0824"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-k\\geometry\\export\\left_side.10d",
+      "bytes": 996096,
+      "sha256": "0cad1e4410cf595721e5300dd5364f9b8a35ed0f9907b413811c80b12775870e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-k\\geometry\\export\\right_side.10d",
+      "bytes": 996096,
+      "sha256": "8ab93e85ba653fc7243d8fb5d708744155596696c013999d4cf17d5d6bd69357"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-k\\field-whole\\export\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.10d",
+      "bytes": 2397312,
+      "sha256": "e75405bb088b7120423883a377af65c79c13948677125f6e896e1d65b41d64da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\geometry\\export\\left_side.10d",
+      "bytes": 303296,
+      "sha256": "8d91578f37c09e2b50722c04e23c928c9f4bcf343a6ffd94c476c5837ea3165d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\geometry\\export\\right_side.10d",
+      "bytes": 303296,
+      "sha256": "d066138e36689a83d553a3932626496f6555f5770a9b33d07cf28f952b852e15"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\geometry\\export\\whole.10d",
+      "bytes": 602496,
+      "sha256": "e044f7daba5cb436c4a68c4e66a23dfe894fd55947caa344d470c2dc696c3e32"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-whole\\export\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.10d",
+      "bytes": 1010816,
+      "sha256": "86a3de11a08a12ec7dd2ba033898a6ba3ec5d840f8ed77bff38db78cb9fbeef9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-i\\field-right-carpal-populated\\export\\right-carpal-populated-registered.10d",
+      "bytes": 282176,
+      "sha256": "09e702dbda8082d5899ec56b07df8a517b4785dc884984d139c6d5bee878c05e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-i\\field-right-carpal-contents\\export\\right-carpal-contents-registered.10d",
+      "bytes": 247616,
+      "sha256": "abd6136af91afa64485de5a4ff678e4da381dfec043c2a1210bb37c198ea32b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-i\\field-left-carpal-populated\\export\\left-carpal-populated-registered.10d",
+      "bytes": 282176,
+      "sha256": "bd01d3ae0a24d900a042559042d599e689b8e5d7d76cce881193a22a601f7431"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-i\\field-left-carpal-contents\\export\\left-carpal-contents-registered.10d",
+      "bytes": 247616,
+      "sha256": "a08813bc7112deeeea79220748c4e4884dc22a78bb23c460059b910c021ce12d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-h\\geometry\\export\\left_side.10d",
+      "bytes": 301504,
+      "sha256": "822bd412ae4cf39b910202fc6e938aa92d57e5547dbebe0f246a6441f69f124d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-h\\geometry\\export\\right_side.10d",
+      "bytes": 301504,
+      "sha256": "bce44abbfdf1119d6b0455cbbdbed659d9e2d0bced026a49e7248f21450bee51"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-h\\geometry\\export\\whole.10d",
+      "bytes": 598912,
+      "sha256": "c4f3c2f112c163eb83bea7bbc8108fc068cd6492e72bc2edfcf78af5c4b5aef2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-h\\field-whole\\export\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.10d",
+      "bytes": 1003264,
+      "sha256": "0b53b32c50eb74619c72727ac0d4121dded8da5eb9b5ccc3353a9150fb84ef4b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-h\\field-right-carpal-populated\\export\\right-carpal-populated-registered.10d",
+      "bytes": 281792,
+      "sha256": "290febc7b95b029bbce7a69785916c7ac61bceb978e7d7b0980fae38685f68c2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-h\\field-right-carpal-interface\\export\\right-carpal-interface-registered.10d",
+      "bytes": 741568,
+      "sha256": "847fb83dc84cc5d1d5b0ea4c77c75d8ed746eadb64628d0fa6cd083e3abe6dcd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-h\\field-right-carpal-contents\\export\\right-carpal-contents-registered.10d",
+      "bytes": 238016,
+      "sha256": "e6f49d45e39d961c1c75c5cbf27ff4989ecf3361cb00781bb795e69148a781e2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-h\\field-left-carpal-populated\\export\\left-carpal-populated-registered.10d",
+      "bytes": 281792,
+      "sha256": "2a3d0ff30b4f6f25fa7a7d27d1f597265fa63bf1c8b960ffc4ffc11b14c169a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-h\\field-left-carpal-interface\\export\\left-carpal-interface-registered.10d",
+      "bytes": 749632,
+      "sha256": "a216ffc8bbaf7f5fa40d9b4ecc17a0256db913687c8840b35e9e47594463cf4e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-h\\field-left-carpal-contents\\export\\left-carpal-contents-registered.10d",
+      "bytes": 238016,
+      "sha256": "bcef7d9a383cf83000e9e2598ba9c1a7ca00da6ca837d7b60b082be1955a52d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-g\\geometry\\export\\left_side.10d",
+      "bytes": 301120,
+      "sha256": "990c940ca241b575716b6745fa1beea4216736ca719154a94d4acb3dec913bdd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-g\\geometry\\export\\right_side.10d",
+      "bytes": 301120,
+      "sha256": "f27255ce6997df89d30cbf9efc173bf5f081986bf3da0da23798c1072418f2c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-g\\geometry\\export\\whole.10d",
+      "bytes": 598144,
+      "sha256": "22df5b6e2f8f5ff2c9fa49eb14e6c4258aef0ee307431647af877b89d61aeec8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-g\\field-whole\\export\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.10d",
+      "bytes": 1002496,
+      "sha256": "234e6328d0714d2d2746b57a4fe8dc6da01688d76fe6b8700740a207743ecb01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-g\\field-right-carpal-populated\\export\\right-carpal-populated-registered.10d",
+      "bytes": 281792,
+      "sha256": "79bd4b29d922b4f28732106836e3869660c8ea0172b498f5758e5d15e4d53694"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-g\\field-right-carpal-interface\\export\\right-carpal-interface-registered.10d",
+      "bytes": 741568,
+      "sha256": "847fb83dc84cc5d1d5b0ea4c77c75d8ed746eadb64628d0fa6cd083e3abe6dcd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-g\\field-right-carpal-contents\\export\\right-carpal-contents-registered.10d",
+      "bytes": 247232,
+      "sha256": "780d108e77ff27ca6ee49030054912d722b6025b74532b7c47a1ec9fd1553d7d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-g\\field-left-carpal-populated\\export\\left-carpal-populated-registered.10d",
+      "bytes": 281792,
+      "sha256": "467c5adff2658805f1b499e9422cf98181621291819bc579ee2a19bbb9600ad1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-g\\field-left-carpal-interface\\export\\left-carpal-interface-registered.10d",
+      "bytes": 749632,
+      "sha256": "a216ffc8bbaf7f5fa40d9b4ecc17a0256db913687c8840b35e9e47594463cf4e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-g\\field-left-carpal-contents\\export\\left-carpal-contents-registered.10d",
+      "bytes": 247232,
+      "sha256": "2eb82871d7e76db1ab3c37290707f1c1202b6234b32ac638f1ba259850f6d829"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-f\\geometry\\export\\left_side.10d",
+      "bytes": 301120,
+      "sha256": "f70ecf1e4f6eaf7fd8016fe956f6cd0146b1e7334f4060dd8d7dd2380cea4a3c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-f\\geometry\\export\\right_side.10d",
+      "bytes": 301120,
+      "sha256": "637b9b2e8d4d4b9df7ca570a3c571eb345db1bbb6264bc04f6fd370ba31e59df"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-f\\geometry\\export\\whole.10d",
+      "bytes": 598144,
+      "sha256": "94b328052cb9fd720de19531822c3b51c45424912ee198579c844270388af98f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-f\\field-whole\\export\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.10d",
+      "bytes": 1002496,
+      "sha256": "bbc3abbc634bf5c8677624d803a749605d6df69e57f7d8fa0cb747d865d0ce81"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-f\\field-right-carpal-populated\\export\\right-carpal-populated-registered.10d",
+      "bytes": 281792,
+      "sha256": "d8fe0704f347e70a2699d886f2b37227343643c0f624190aa2aae83c8c1fe79b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-f\\field-right-carpal-interface\\export\\right-carpal-interface-registered.10d",
+      "bytes": 741568,
+      "sha256": "847fb83dc84cc5d1d5b0ea4c77c75d8ed746eadb64628d0fa6cd083e3abe6dcd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-f\\field-right-carpal-contents\\export\\right-carpal-contents-registered.10d",
+      "bytes": 247232,
+      "sha256": "9085f748e0a020ba263e51b3fb54fe4f59c7697a2b30d5299b65cbb1b91bbd06"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-f\\field-left-carpal-populated\\export\\left-carpal-populated-registered.10d",
+      "bytes": 281792,
+      "sha256": "ee457b08c704cee95eeccfc2966856d058f4b43752fc2ed859065043c0333013"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-f\\field-left-carpal-interface\\export\\left-carpal-interface-registered.10d",
+      "bytes": 749632,
+      "sha256": "a216ffc8bbaf7f5fa40d9b4ecc17a0256db913687c8840b35e9e47594463cf4e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-f\\field-left-carpal-contents\\export\\left-carpal-contents-registered.10d",
+      "bytes": 247232,
+      "sha256": "5f961356567ed6e169022746c22df6d1c2ea66d421542a7cb0fde9b67e70a1a0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-e\\geometry\\export\\left_side.10d",
+      "bytes": 301120,
+      "sha256": "b5da13e54905dc08b850176b27860c7a646665956c5fd6faefcaaad3ada2ea4d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-e\\geometry\\export\\right_side.10d",
+      "bytes": 301120,
+      "sha256": "5f717e055f333ae389c2a390ab8b96539c902d9e00158c6633a1210740fd167f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-e\\geometry\\export\\whole.10d",
+      "bytes": 598144,
+      "sha256": "f7a39a541104ca804fe92e5170b5a541cb17f019ce058939c2a0582aebf18ad7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-e\\field-right-carpal-populated\\export\\right-carpal-populated-registered.10d",
+      "bytes": 281792,
+      "sha256": "c2cdd996e473f541505bae25dcd04b2dc31766f403f45d2188a12c308b225eba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-e\\field-right-carpal-interface\\export\\right-carpal-interface-registered.10d",
+      "bytes": 738112,
+      "sha256": "e13715858fa51682052666f6e58b58568dce36df0926712a1210731d02024145"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-e\\field-right-carpal-contents\\export\\right-carpal-contents-registered.10d",
+      "bytes": 241472,
+      "sha256": "4930008fa287b6b25862ea763ed7d4fc26b670b591248eb39924ff392e8df86a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-e\\field-left-carpal-populated\\export\\left-carpal-populated-registered.10d",
+      "bytes": 281792,
+      "sha256": "6ab54e8ef43786f1178602c798685a9e58203bbe28afb452128a39159e2bb0d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-e\\field-left-carpal-interface\\export\\left-carpal-interface-registered.10d",
+      "bytes": 743872,
+      "sha256": "62c2648b95f5a73eff57e6ab6bb4f1df7fce074062f4528845a068e8f8bb2b5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-e\\field-left-carpal-contents\\export\\left-carpal-contents-registered.10d",
+      "bytes": 241472,
+      "sha256": "2e8d61afced26386d8003f87065c66dcdecd531fd0006c9ca8a9bc98106ae30f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-d\\geometry\\export\\left_side.10d",
+      "bytes": 301120,
+      "sha256": "af54dff55830bb50ddd36296d23782fe5486e93ee9348c108ae586a05381bfcb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-d\\geometry\\export\\right_side.10d",
+      "bytes": 301120,
+      "sha256": "e62d0e460d2c42140bfcaec0fe8f67d1bd26d177b62d4184436585b963888ea2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-d\\geometry\\export\\whole.10d",
+      "bytes": 598144,
+      "sha256": "e52f96e2a027646ae41d4bcd36ad7bd76f74096ff476e0b0708fe3d0d5a9f395"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-d\\field-right-carpal-populated\\export\\right-carpal-populated-registered.10d",
+      "bytes": 284096,
+      "sha256": "4b7119b58739ccebe3bd808f240d6f6186f204d17e3fc12b857428a0bcf3fe75"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-d\\field-right-carpal-interface\\export\\right-carpal-interface-registered.10d",
+      "bytes": 737216,
+      "sha256": "9226192e3eb57048f7b53d562c12263a88d9f81e93ab63d864ff196273427c07"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-d\\field-left-carpal-populated\\export\\left-carpal-populated-registered.10d",
+      "bytes": 284096,
+      "sha256": "ff6410ebab130269db6f4537ac0dddd8aa59eddb2c9ed55f340367c25ec1dfda"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-d\\field-left-carpal-interface\\export\\left-carpal-interface-registered.10d",
+      "bytes": 734912,
+      "sha256": "611b9152fcb15c36fd2ed20ab1207fe3c6a3d68ac0c4a9ec61c4b4b443d76847"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-centered\\field-right-carpal-interface\\export\\right-carpal-interface-registered.10d",
+      "bytes": 1505920,
+      "sha256": "0e8c53b3952c1dc610adaef957bb68da634d9dc372e64e5db1ed8260b07abc01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-centered\\field-left-carpal-interface\\export\\left-carpal-interface-registered.10d",
+      "bytes": 1512832,
+      "sha256": "2c7d64eb87a3728dcba4a9ab18259a9dcc209641511adcb8f285521525d54158"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-c\\geometry-right\\export\\right_side.10d",
+      "bytes": 314496,
+      "sha256": "fa0fc5a1fe730ea739c0f7a57171a543530422325bc83f82b7c71641f313565f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-c\\field-right-carpal-populated\\export\\right-carpal-populated-registered.10d",
+      "bytes": 291008,
+      "sha256": "5b2bc8543fefede3e43f93c714da9a0eb9e047e3004ffe3f67660adda6006ec6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-c\\field-right-carpal-interface\\export\\right-carpal-interface-registered.10d",
+      "bytes": 744256,
+      "sha256": "d0da95bc15ac9310387de1659ffbb719c8e6acf4865ba9d8ff9c44ba03474b1d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-c\\field-left-carpal-populated\\export\\left-carpal-populated-registered.10d",
+      "bytes": 291008,
+      "sha256": "138a15052d96d3860f64245cd633b6a83fb062e1e2b1a461f09bba68fd78b008"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-c\\field-left-carpal-interface\\export\\left-carpal-interface-registered.10d",
+      "bytes": 741952,
+      "sha256": "5f806c62022f3afa6846bda26991af07161104a1610c799e8047274640f7d56f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-b\\geometry-right\\export\\right_side.10d",
+      "bytes": 315264,
+      "sha256": "a0930ca9d4bddf1651a8a4a110e6fcaddfa55de70dfdcd2887803420c5d1177c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-b\\field-right-carpal-populated\\export\\right-carpal-populated-registered.10d",
+      "bytes": 292864,
+      "sha256": "6a0436a3dd40c140306ed57b804778f3e5ec4692d530317b17f6a6949dadcabd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-b\\field-right-carpal-interface\\export\\right-carpal-interface-registered.10d",
+      "bytes": 254272,
+      "sha256": "bf9d0b4368d8b3d6e25424a1f0b1fb9ea14b56bde9d4d19db003b8615323db97"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-b\\field-right-carpal-contents\\export\\right-carpal-contents-registered.10d",
+      "bytes": 240320,
+      "sha256": "0a675f256ac89af22b8f0065bb039eda58640984fab2d59e4a311afe246b382e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-b\\field-left-carpal-populated\\export\\left-carpal-populated-registered.10d",
+      "bytes": 292864,
+      "sha256": "7e732662aef68e0613835d2c7f14a3a17ddf6f993feb523197955a504a9a8783"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-b\\field-left-carpal-interface\\export\\left-carpal-interface-registered.10d",
+      "bytes": 254272,
+      "sha256": "b268f83b619b3d9a7ee3c7d815cf0aef1cb112820f8748c589e95156356f6705"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-b\\field-left-carpal-contents\\export\\left-carpal-contents-registered.10d",
+      "bytes": 240320,
+      "sha256": "4d528a007c8a8d9fb087f296e82b215244a610d3400b89941e408be82cf9b9c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-right-carpal-populated\\export\\right-carpal-populated-registered.10d",
+      "bytes": 266368,
+      "sha256": "38255c8c0640292e72517c4d56296d8750a5e1a7c0fa3a93cf8fa326c7adcd37"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-right-carpal-interface\\export\\right-carpal-interface-registered.10d",
+      "bytes": 239296,
+      "sha256": "a58140bfc8f2a7e111ce35c6e26c19a4b1366591e58e9f7bc35d86af844d63ea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-right-carpal-contents\\export\\right-carpal-contents-registered.10d",
+      "bytes": 233408,
+      "sha256": "8a5469e1ea6d3c37a4aae0bce4dff589262f2fecb0de82f56a60a6d45e61d341"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-left-carpal-populated\\export\\left-carpal-populated-registered.10d",
+      "bytes": 266368,
+      "sha256": "fe4020230f4e3d8fcda2019a09e37dc264ddf81bf22ed288c31741532271786c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-left-carpal-interface\\export\\left-carpal-interface-registered.10d",
+      "bytes": 239296,
+      "sha256": "e4a47e0fe3dcb4aa7975915aee96479d4300b88617ff754982f41aefdf83311e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-a\\field-left-carpal-contents\\export\\left-carpal-contents-registered.10d",
+      "bytes": 233408,
+      "sha256": "f6fde8f4e2b1efb44cb53fdca4e16d7d8790d0990a0d25271c882adfaad004d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.10d",
+      "bytes": 2397312,
+      "sha256": "e75405bb088b7120423883a377af65c79c13948677125f6e896e1d65b41d64da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\left-carpal-contents-registered.10d",
+      "bytes": 247616,
+      "sha256": "a08813bc7112deeeea79220748c4e4884dc22a78bb23c460059b910c021ce12d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\left-carpal-interface-registered.10d",
+      "bytes": 749632,
+      "sha256": "a216ffc8bbaf7f5fa40d9b4ecc17a0256db913687c8840b35e9e47594463cf4e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\left-carpal-populated-registered.10d",
+      "bytes": 282176,
+      "sha256": "bd01d3ae0a24d900a042559042d599e689b8e5d7d76cce881193a22a601f7431"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\left-midcarpal-registered.10d",
+      "bytes": 246784,
+      "sha256": "967890782b7b12a3368cb11a7245d11bcaee027f4cc73c4a6e7e131c5ce5d869"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\left-radiocarpal-registered.10d",
+      "bytes": 256000,
+      "sha256": "586fa4026089bbc42aab802bd52bdcd6594f1e54e017d1ca3eb6c143f27c9311"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\left-thumb-cmc-registered.10d",
+      "bytes": 132736,
+      "sha256": "8a54954b346e581e7554c678dfa509c86712273a49d34624d268f12772831034"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\right-carpal-contents-registered.10d",
+      "bytes": 247616,
+      "sha256": "abd6136af91afa64485de5a4ff678e4da381dfec043c2a1210bb37c198ea32b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\right-carpal-interface-registered.10d",
+      "bytes": 741568,
+      "sha256": "847fb83dc84cc5d1d5b0ea4c77c75d8ed746eadb64628d0fa6cd083e3abe6dcd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\right-carpal-populated-registered.10d",
+      "bytes": 282176,
+      "sha256": "09e702dbda8082d5899ec56b07df8a517b4785dc884984d139c6d5bee878c05e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\right-midcarpal-registered.10d",
+      "bytes": 246784,
+      "sha256": "fa7bf02f7dca01d135a007028420dfe82bf063eec0231ac2e77caecdfdbd26ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\right-radiocarpal-registered.10d",
+      "bytes": 256000,
+      "sha256": "d642c20bfca2e79afc298f005291ad5cec6abb208337fd924722c2155058fac2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\right-thumb-cmc-registered.10d",
+      "bytes": 132736,
+      "sha256": "3ef26ff9bd5ac5265113f235e4467b2c7e4317a5c04936bb0c3ccff9c5d781f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\motion\\left-index-pip-flexion.10d",
+      "bytes": 19712,
+      "sha256": "aa73bd8155afdb3833e50fe662394aa76256ed2b3c772bcce691964505ffe510"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\motion\\left-index-pip-rest.10d",
+      "bytes": 19712,
+      "sha256": "8a3b85ca2b2520389dff0b236e4389a1b8ee20c3cb202412e33b13a3ea14fe17"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\motion\\right-index-pip-flexion.10d",
+      "bytes": 19712,
+      "sha256": "d34aae503d5fce57ab2730b501d9f93de61ceb3670622cbde155859944f5c98a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\motion\\right-index-pip-rest.10d",
+      "bytes": 19712,
+      "sha256": "5e9c485cd2871b6478d02a9cb70516ea70681edd20e15386f0060bc6cf0f0824"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\regions\\left_side.10d",
+      "bytes": 996096,
+      "sha256": "0cad1e4410cf595721e5300dd5364f9b8a35ed0f9907b413811c80b12775870e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\regions\\right_side.10d",
+      "bytes": 996096,
+      "sha256": "8ab93e85ba653fc7243d8fb5d708744155596696c013999d4cf17d5d6bd69357"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\element.q42",
+      "bytes": 23035,
+      "sha256": "0e2fd6bfebaa5182d6064d3aaadcb9485b3281d13dd7ba2f00194ddeac4b1d1d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.q42",
+      "bytes": 23035,
+      "sha256": "059b7160cf123786731f9d21c41a30586e5962a6ccce08dd76000e13fa495999"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\semantic-native-f\\element.q42",
+      "bytes": 21288,
+      "sha256": "4641663f87fee4a4972e784d18bb19cade856fd18148eba1458845d3f89590a2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\semantic-native-f\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.q42",
+      "bytes": 21288,
+      "sha256": "d456d1214ec5439ea9ee6bc418372813be1f320534b8ed2b92ab51bd909979f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\element.q42",
+      "bytes": 23035,
+      "sha256": "0e2fd6bfebaa5182d6064d3aaadcb9485b3281d13dd7ba2f00194ddeac4b1d1d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.q42",
+      "bytes": 23035,
+      "sha256": "059b7160cf123786731f9d21c41a30586e5962a6ccce08dd76000e13fa495999"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\element.q42",
+      "bytes": 23035,
+      "sha256": "0e2fd6bfebaa5182d6064d3aaadcb9485b3281d13dd7ba2f00194ddeac4b1d1d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.q42",
+      "bytes": 23035,
+      "sha256": "059b7160cf123786731f9d21c41a30586e5962a6ccce08dd76000e13fa495999"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\element.q42",
+      "bytes": 23035,
+      "sha256": "0e2fd6bfebaa5182d6064d3aaadcb9485b3281d13dd7ba2f00194ddeac4b1d1d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2.q42",
+      "bytes": 23035,
+      "sha256": "059b7160cf123786731f9d21c41a30586e5962a6ccce08dd76000e13fa495999"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\strict\\export\\sections\\coronal-bilateral-radiocarpal-midcarpal-mcp.json",
+      "bytes": 1421,
+      "sha256": "438a28c24e9d8c4164ba7fde60be87755abdb30a38f9c47e8c3ee6880aa1ad2a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\package-native-j\\export\\sections\\coronal-bilateral-radiocarpal-midcarpal-mcp.json",
+      "bytes": 1421,
+      "sha256": "438a28c24e9d8c4164ba7fde60be87755abdb30a38f9c47e8c3ee6880aa1ad2a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-k\\field-whole\\export\\sections\\coronal-bilateral-radiocarpal-midcarpal-mcp.json",
+      "bytes": 1421,
+      "sha256": "df3cdf43be441bec5e793c7734ac4af205d48bf1f491b0ff227037e1cd824695"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-j\\field-whole\\export\\sections\\coronal-bilateral-radiocarpal-midcarpal-mcp.json",
+      "bytes": 1421,
+      "sha256": "438a28c24e9d8c4164ba7fde60be87755abdb30a38f9c47e8c3ee6880aa1ad2a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-h\\field-whole\\export\\sections\\coronal-bilateral-radiocarpal-midcarpal-mcp.json",
+      "bytes": 1421,
+      "sha256": "59b71f984ed1bf92074f0eab52343915c262b6d792303295523b8137be58be17"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-g\\field-whole\\export\\sections\\coronal-bilateral-radiocarpal-midcarpal-mcp.json",
+      "bytes": 1421,
+      "sha256": "131c691044b2c63ee96379db4bb8946b311675bdcb1cffd21bf783690aa6e702"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\native-f\\field-whole\\export\\sections\\coronal-bilateral-radiocarpal-midcarpal-mcp.json",
+      "bytes": 1421,
+      "sha256": "934a1498a3b317612bc17c60adfaf350ce123427c78f6f6fac7e46d207f25965"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4\\canonical\\strict\\export\\sections\\coronal-bilateral-radiocarpal-midcarpal-mcp.json",
+      "bytes": 1421,
+      "sha256": "df3cdf43be441bec5e793c7734ac4af205d48bf1f491b0ff227037e1cd824695"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

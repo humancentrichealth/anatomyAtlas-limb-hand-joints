@@ -1,0 +1,9 @@
+{
+  "job": "LIMB-HAND-JOINTS",
+  "assetId": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-radiocarpal-midcarpal-carpometacarpal-metacarpophalangeal-interphalangeal-and-flexor-retinaculum-carpal-tunnels-skl2:r4",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Bilateral adult reference osseous wrists and hands with radiocarpal and midcarpal capsules, separately registered thumb saddle cavities, common CMC, MCP and digital interphalangeal capsules. A transverse retinacular roof and osseous-fit volar lining surround retained tendon and median nerve tissues with distinct radial and ulnar synovial bursal boundaries.",
+  "openScope": "Synthetic reference joint clearance and capsule thickness. The W77 tendon and nerve profiles retain their order and identity with a measured dorsopalmar section fit in the osteological chart. Native retinacular insertion bundles approach the roof and four osseous pillars within 0.1 mm, with finite separation retained between the tissue and bone geometry. Model anchors and passive poses are teaching witnesses. The registered Y79 mm carpal dissection preserves its open longitudinal passage and accompanies the Y73 mm exact whole-model comparison. Fluid pressure, vascular perfusion, calibrated ligament strain, patient-specific fit, and qualified clinical acceptance remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hand-joints-bilateral-r4"
+}
